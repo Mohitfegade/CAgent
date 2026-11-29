@@ -1,0 +1,64 @@
+{
+  "schema_version": "2026-11-01",
+  "rules": {
+    "value_threshold": {
+      "default_paise": 5000000,
+      "default_rupees": 50000,
+      "applies_to": "consignment_total_value_incl_taxes",
+      "state_overrides_paise": {
+        "07": 10000000,
+        "27": 10000000,
+        "33": 10000000,
+        "19": 10000000
+      },
+      "citation": "CGST Rules, 2017 — Rule 138(1)",
+      "last_verified": "2026-11-01",
+      "note": "Verify against current official portal/advisory (ewaybillgst.gov.in). Interstate default is Rs 50,000; intra-state thresholds in states such as Delhi (07), Maharashtra (27), Tamil Nadu (33), and West Bengal (19) may be Rs 1,00,000 or differ by state notification."
+    },
+    "validity_km_per_day": {
+      "regular_km_per_day": 200,
+      "odc_km_per_day": 20,
+      "first_day_minimum_days": 1,
+      "expiry_time_ist": "23:59",
+      "citation": "CGST Rules, 2017 — Rule 138(10), amended w.e.f. 01.01.2021 (Notification No. 94/2020-CT)",
+      "last_verified": "2026-11-01",
+      "note": "Verify against current official portal/advisory. Every 200 km (or part thereof) = 1 day for regular cargo; 20 km (or part thereof) = 1 day for Over Dimensional Cargo (ODC). Validity expires at midnight of the relevant day in IST."
+    },
+    "extension_window": {
+      "before_expiry_hours": 8,
+      "after_expiry_hours": 8,
+      "citation": "CGST Rules, 2017 — Rule 138(10) third proviso",
+      "last_verified": "2026-11-01",
+      "note": "Verify against current official portal/advisory. E-Way Bill validity can be extended within 8 hours before and up to 8 hours after expiry."
+    },
+    "max_document_age": {
+      "max_days": 180,
+      "citation": "NIC E-Way Bill Portal Validation / GSTN Advisory",
+      "last_verified": "2026-11-01",
+      "note": "Verify against current official portal/advisory. Document date older than 180 days from generation date is blocked on the portal."
+    },
+    "part_b_short_distance": {
+      "max_distance_km": 50,
+      "requires_same_state": true,
+      "citation": "CGST Rules, 2017 — Rule 138(3) & Rule 138(5) proviso",
+      "last_verified": "2026-11-01",
+      "note": "Verify against current official portal/advisory. Part B (vehicle details) is optional for intra-state movement up to 50 km between consignor/consignee and transporter's place of business."
+    },
+    "ship_to_gstin_requirement": {
+      "unregistered_token": "URP",
+      "bill_to_ship_to_uses_bill_to_gstin": true,
+      "citation": "NIC EWB JSON Attributes v1.1.1026 — Validations #8 & #9",
+      "last_verified": "2026-11-01",
+      "note": "Verify against current official portal/advisory. For Bill-To Ship-To (transType=2/4), toGstin/toTrdName/toStateCode reflect Bill-To party while toAddr1/toAddr2/toPlace/toPincode/actualToStateCode reflect Ship-To party. Unregistered persons use 'URP'."
+    },
+    "bulk_json_schema": {
+      "version": "1.0.1118",
+      "attributes_doc_version": "1.1.1026",
+      "max_distance_km": 4000,
+      "invoice_total_tolerance_paise": 200,
+      "citation": "NIC EWB JSON Schema (draft-04) & Bulk E-waybill Sample JSON",
+      "last_verified": "2026-11-01",
+      "note": "Verify against current official portal/advisory. Official NIC Attributes sheet header reads Version 1.1.1026 while the Bulk Sample JSON uses version '1.0.1118'."
+    }
+  }
+}

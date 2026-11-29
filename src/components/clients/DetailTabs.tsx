@@ -8,7 +8,7 @@ import { ReturnsTabContent } from '@/components/exports';
 import type { ClientListItem } from '@/lib/clients/types';
 import type { Client } from '@/lib/domain/tenancy';
 
-export type ClientTabId = 'overview' | 'bills' | 'gstr2b' | 'reconciliation' | 'cases' | 'returns';
+export type ClientTabId = 'overview' | 'bills' | 'sales' | 'gstr2b' | 'reconciliation' | 'eway' | 'gstr3b' | 'cases' | 'returns';
 
 export interface DetailTabsProps {
   client: ClientListItem;
@@ -26,8 +26,11 @@ interface TabOption {
 const TABS: TabOption[] = [
   { id: 'overview', label: 'Overview' },
   { id: 'bills', label: 'Bills' },
+  { id: 'sales', label: 'Outward Sales' },
   { id: 'gstr2b', label: 'GSTR-2B' },
   { id: 'reconciliation', label: 'Reconciliation' },
+  { id: 'eway', label: 'E-Way Bills' },
+  { id: 'gstr3b', label: 'GSTR-3B' },
   { id: 'cases', label: 'Cases' },
   { id: 'returns', label: 'Returns' },
 ];
@@ -41,20 +44,29 @@ export function DetailTabs({
 }: DetailTabsProps) {
   const pathname = usePathname();
   const isOnBillsRoute = pathname?.endsWith('/bills') || pathname?.includes('/bills');
+  const isOnSalesRoute = pathname?.endsWith('/sales') || pathname?.includes('/sales');
   const isOnGstr2bRoute = pathname?.endsWith('/gstr2b') || pathname?.includes('/gstr2b');
   const isOnReconciliationRoute = pathname?.endsWith('/reconciliation') || pathname?.includes('/reconciliation');
   const isOnCasesRoute = pathname?.endsWith('/cases') || pathname?.includes('/cases');
+  const isOnEwayRoute = pathname?.endsWith('/eway') || pathname?.includes('/eway');
+  const isOnGstr3bRoute = pathname?.endsWith('/gstr3b') || pathname?.includes('/gstr3b');
 
   // Determine starting tab from pathname or initialTab prop
   const defaultTab: ClientTabId = isOnBillsRoute
     ? 'bills'
-    : isOnGstr2bRoute
-      ? 'gstr2b'
-      : isOnReconciliationRoute
-        ? 'reconciliation'
-        : isOnCasesRoute
-          ? 'cases'
-          : (initialTab ?? 'overview');
+    : isOnSalesRoute
+      ? 'sales'
+      : isOnGstr2bRoute
+        ? 'gstr2b'
+        : isOnReconciliationRoute
+          ? 'reconciliation'
+          : isOnCasesRoute
+            ? 'cases'
+            : isOnEwayRoute
+              ? 'eway'
+              : isOnGstr3bRoute
+                ? 'gstr3b'
+                : (initialTab ?? 'overview');
 
   const [activeTab, setActiveTab] = useState<ClientTabId>(defaultTab);
 
@@ -76,7 +88,7 @@ export function DetailTabs({
           }`;
 
           // If on a sub-route and clicking Overview, navigate back to client overview
-          if (tab.id === 'overview' && (isOnBillsRoute || isOnGstr2bRoute || isOnReconciliationRoute || isOnCasesRoute)) {
+          if (tab.id === 'overview' && (isOnBillsRoute || isOnSalesRoute || isOnGstr2bRoute || isOnReconciliationRoute || isOnCasesRoute || isOnEwayRoute || isOnGstr3bRoute)) {
             return (
               <Link
                 key={tab.id}
@@ -102,6 +114,23 @@ export function DetailTabs({
                 aria-controls={`tabpanel-${tab.id}`}
                 id={`tab-${tab.id}`}
                 href={`/app/clients/${client.id}/bills`}
+                className={tabClasses}
+              >
+                {tab.label}
+              </Link>
+            );
+          }
+
+          // If clicking Outward Sales and not on sales route, navigate cleanly
+          if (tab.id === 'sales' && !isOnSalesRoute) {
+            return (
+              <Link
+                key={tab.id}
+                role="tab"
+                aria-selected={isActive}
+                aria-controls={`tabpanel-${tab.id}`}
+                id={`tab-${tab.id}`}
+                href={`/app/clients/${client.id}/sales`}
                 className={tabClasses}
               >
                 {tab.label}
@@ -153,6 +182,40 @@ export function DetailTabs({
                 aria-controls={`tabpanel-${tab.id}`}
                 id={`tab-${tab.id}`}
                 href={`/app/clients/${client.id}/cases`}
+                className={tabClasses}
+              >
+                {tab.label}
+              </Link>
+            );
+          }
+
+          // If clicking E-Way Bills and not on eway route, navigate cleanly
+          if (tab.id === 'eway' && !isOnEwayRoute) {
+            return (
+              <Link
+                key={tab.id}
+                role="tab"
+                aria-selected={isActive}
+                aria-controls={`tabpanel-${tab.id}`}
+                id={`tab-${tab.id}`}
+                href={`/app/clients/${client.id}/eway`}
+                className={tabClasses}
+              >
+                {tab.label}
+              </Link>
+            );
+          }
+
+          // If clicking GSTR-3B and not on gstr3b route, navigate cleanly
+          if (tab.id === 'gstr3b' && !isOnGstr3bRoute) {
+            return (
+              <Link
+                key={tab.id}
+                role="tab"
+                aria-selected={isActive}
+                aria-controls={`tabpanel-${tab.id}`}
+                id={`tab-${tab.id}`}
+                href={`/app/clients/${client.id}/gstr3b`}
                 className={tabClasses}
               >
                 {tab.label}

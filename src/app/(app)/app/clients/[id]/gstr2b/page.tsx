@@ -11,6 +11,7 @@ import { getGstr2bImports, type Gstr2bImportListItem } from '@/lib/gstr2b/querie
 import { ClientHeader } from '@/components/clients/ClientHeader';
 import { DetailTabs } from '@/components/clients/DetailTabs';
 import { Gstr2bManager } from '@/components/gstr2b/Gstr2bManager';
+import { ContextualEmptyState } from '@/components/nav/ContextualEmptyState';
 
 export const metadata = {
   title: 'GSTR-2B & IMS Ledger | GST Saathi',
@@ -92,6 +93,15 @@ async function Gstr2bContent({
         isFirmAdmin={isFirmAdmin}
         initialTab="gstr2b"
       >
+        {imports.length === 0 && (
+          <div className="mb-6">
+            <ContextualEmptyState
+              featureId="gstr2b-import"
+              clientId={id}
+              clientContext={{ hasClient: true }}
+            />
+          </div>
+        )}
         <Gstr2bManager
           clientId={id}
           clientGstin={client.gstin}

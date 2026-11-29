@@ -1,0 +1,78 @@
+{
+  "schema_version": "2026-11-01",
+  "rules": {
+    "itc_setoff_order": {
+      "steps": [
+        {
+          "credit_head": "igst",
+          "against_heads": ["igst", "cgst", "sgst"]
+        },
+        {
+          "credit_head": "cgst",
+          "against_heads": ["cgst", "igst"]
+        },
+        {
+          "credit_head": "sgst",
+          "against_heads": ["sgst", "igst"]
+        },
+        {
+          "credit_head": "cess",
+          "against_heads": ["cess"]
+        }
+      ],
+      "allow_cgst_sgst_cross_use": false,
+      "citation": "Section 49(5), Section 49A, Section 49B CGST Act, 2017 & Rule 88A CGST Rules, 2017",
+      "last_verified": "2026-11-01",
+      "note": "Verify against current advisory. IGST credit must be exhausted completely before utilizing CGST or SGST credit. CGST credit cannot pay SGST and SGST credit cannot pay CGST."
+    },
+    "interest": {
+      "annual_rate_bps": 1800,
+      "days_in_year": 365,
+      "applies_to": "net_cash_tax_liability",
+      "estimate_disclaimer": "Estimate only — Table 5.1 interest is system-computed by the GST portal and the portal value is final.",
+      "citation": "Section 50(1) CGST Act, 2017 (Proviso — interest on net cash tax liability)",
+      "last_verified": "2026-11-01",
+      "note": "Verify against current advisory. Interest under Section 50 is 18% p.a. (1800 bps) for delayed return filing on the cash portion; exact portal calculation in Table 5.1 governs."
+    },
+    "late_fee": {
+      "non_nil_per_day_total_paise": 5000,
+      "nil_per_day_total_paise": 2000,
+      "cgst_share_bps": 5000,
+      "sgst_share_bps": 5000,
+      "caps_paise": {
+        "nil": 50000,
+        "upto_1_5cr": 200000,
+        "upto_5cr": 500000,
+        "above_5cr": 1000000
+      },
+      "estimate_disclaimer": "Estimate only — portal-computed late fee for the tax period is final.",
+      "citation": "Section 47 CGST Act, 2017 & Notification No. 19/2021-CT (rationalized late fee caps)",
+      "last_verified": "2026-11-01",
+      "note": "Verify against current advisory. Standard late fee is Rs 50/day (Rs 25 CGST + Rs 25 SGST) for non-nil returns and Rs 20/day (Rs 10 CGST + Rs 10 SGST) for nil returns, subject to turnover-based caps."
+    },
+    "lock_flags": {
+      "table_3_1_locked": true,
+      "table_3_2_locked": true,
+      "table_4_auto_populated_from_ims": true,
+      "table_4_manual_edit_removed": "unconfirmed",
+      "citation": "GSTN Advisories on Non-Editable Auto-Populated GSTR-3B & IMS Integration",
+      "last_verified": "2026-11-01",
+      "note": "Verify against current advisory. Tables 3.1/3.2 auto-populate from GSTR-1/GSTR-1A and are non-editable (corrections require GSTR-1A). Table 4 auto-populates from GSTR-2B/IMS actions; removal of manual edits in Table 4 is marked 'unconfirmed' pending portal confirmation."
+    },
+    "due_dates": {
+      "monthly_due_day": 20,
+      "qrmp_group_x_due_day": 22,
+      "qrmp_group_y_due_day": 24,
+      "citation": "Section 39(1) CGST Act, 2017 & Rule 61 CGST Rules, 2017",
+      "last_verified": "2026-11-01",
+      "note": "Verify against current advisory. Monthly GSTR-3B is due on the 20th of the succeeding month (22nd/24th for QRMP quarterly filers)."
+    },
+    "portal_import_adapter": {
+      "adapter_version": "2024.1-gstn-auto3b",
+      "required_top_level_keys": ["gstin", "ret_period", "sup_details", "itc_elg"],
+      "citation": "GSTN Offline/Auto-Populated GSTR-3B Summary JSON Structure",
+      "last_verified": "2026-11-01",
+      "note": "UNCONFIRMED against a real downloaded GSTR-3B portal JSON file — verify exact field names (sup_details, osup_det, isup_rev, inter_sup, itc_elg, itc_avl, itc_rev, itc_net, itc_inelg, etc.) with an actual portal download."
+    }
+  }
+}

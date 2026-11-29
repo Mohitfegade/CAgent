@@ -7,6 +7,9 @@ import { createServerClient } from '@/lib/supabase/server';
 import type { Database } from '@/lib/database.types';
 import { getDocumentStatusCounts, listDocuments } from '@/lib/uploads/queries';
 import { getStatusBadgeStyle } from '@/lib/uploads/status-labels';
+import { getOwnerPortalNextActionContext } from '@/lib/nav/queries';
+import { getOwnerPrimaryNextAction } from '@/lib/nav/nextAction';
+import { OwnerPrimaryActionCard } from '@/components/nav/DoThisNextCard';
 
 export const metadata: Metadata = {
   title: 'Shop Owner Portal',
@@ -146,8 +149,18 @@ export default async function PortalPage({ searchParams }: PortalPageProps) {
     billCounts.uploaded + billCounts.queued + billCounts.processing;
   const needsAttentionCount = billCounts.needsReview + billCounts.failed;
 
+  const ownerNextInput = activeClient
+    ? await getOwnerPortalNextActionContext(activeClient.id)
+    : null;
+  const ownerPrimaryAction = ownerNextInput
+    ? getOwnerPrimaryNextAction(ownerNextInput)
+    : null;
+
   return (
-    <div className="space-y-8 max-w-4xl">
+    <div className="space-y-8 max-w-4xl" data-tour-id="tour-portal-home">
+      {ownerPrimaryAction && (
+        <OwnerPrimaryActionCard action={ownerPrimaryAction} />
+      )}
       {/* Title & Introduction */}
       <div className="space-y-2">
         <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-ink">

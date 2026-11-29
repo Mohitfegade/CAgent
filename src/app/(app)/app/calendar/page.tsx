@@ -11,6 +11,11 @@ import {
   type ComplianceEventType,
   type SchemeType,
 } from '@/components/cockpit/ComplianceCalendar';
+import { EwayExpiryBanner } from '@/components/eway/EwayExpiryBanner';
+import { Gstr3bAlertsBanner } from '@/components/gstr3b/Gstr3bAlertsBanner';
+import { listExpiringEwayBillsForFirm } from '@/lib/eway/queries';
+import { summarizeCockpitEwayAlerts } from '@/lib/eway/expiry';
+import { listGstr3bAlertsForFirm } from '@/lib/gstr3b/queries';
 import CalendarLoading from './loading';
 
 export const instant = false;
@@ -82,14 +87,24 @@ async function CalendarContent({ searchParams }: CalendarPageProps) {
       ? (search.scheme as SchemeType)
       : 'all';
 
+  const [ewayBills, gstr3bAlerts] = await Promise.all([
+    listExpiringEwayBillsForFirm().catch(() => []),
+    listGstr3bAlertsForFirm(undefined, now).catch(() => []),
+  ]);
+  const ewaySummary = summarizeCockpitEwayAlerts(ewayBills, now);
+
   return (
-    <ComplianceCalendar
-      clients={clientsInput}
-      period={period}
-      referenceDate={now}
-      initialEventType={initialEventType}
-      initialScheme={initialScheme}
-    />
+    <div className="space-y-6">
+      <Gstr3bAlertsBanner alerts={gstr3bAlerts} />
+      <EwayExpiryBanner summary={ewaySummary} />
+      <ComplianceCalendar
+        clients={clientsInput}
+        period={period}
+        referenceDate={now}
+        initialEventType={initialEventType}
+        initialScheme={initialScheme}
+      />
+    </div>
   );
 }
 

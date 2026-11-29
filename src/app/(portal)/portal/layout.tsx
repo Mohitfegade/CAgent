@@ -7,6 +7,8 @@ import { requireClientAccess } from '@/lib/auth/roles';
 import { createServerClient } from '@/lib/supabase/server';
 import { I18nProvider } from '@/lib/i18n';
 import { PortalNav, PortalNavFallback } from './PortalNav';
+import { PortalMobileNav } from '@/components/nav/PortalMobileNav';
+import { getUserTourProgress } from '@/lib/tour/queries';
 
 export const instant = false;
 
@@ -37,6 +39,12 @@ export default async function PortalLayout({
     session.currentClient?.name ||
     (session.clients.length > 0 ? session.clients[0].name : '');
   const userEmail = session.user.email ?? '';
+
+  const initialTourProgress = await getUserTourProgress({
+    userId: session.user.id,
+    firmId: session.firm?.id ?? null,
+    role: 'owner',
+  });
 
   return (
     <I18nProvider>
@@ -86,9 +94,13 @@ export default async function PortalLayout({
       </header>
 
       {/* Main Container */}
-      <main id="portal-main" tabIndex={-1} className="flex-1 max-w-[1280px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 lg:py-10 focus:outline-none">
+      <main id="portal-main" tabIndex={-1} className="flex-1 max-w-[1280px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 pb-24 md:pb-10 lg:py-10 focus:outline-none">
         {children}
       </main>
+
+      <Suspense fallback={null}>
+        <PortalMobileNav defaultClientId={session.clients[0]?.id ?? null} initialTourProgress={initialTourProgress} />
+      </Suspense>
     </div>
   </I18nProvider>
   );

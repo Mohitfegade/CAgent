@@ -8,6 +8,14 @@ import { withDemoTimeout } from '@/lib/auth/dev-mock';
 import { checkIsDemoMode } from '@/lib/env';
 import type { FirmCockpitOverview, TimeTrialItem } from '@/lib/cockpit/types';
 import { CockpitOverview } from '@/components/cockpit/CockpitOverview';
+import { EwayExpiryBanner } from '@/components/eway/EwayExpiryBanner';
+import { Gstr3bAlertsBanner } from '@/components/gstr3b/Gstr3bAlertsBanner';
+import { DoThisNextCard } from '@/components/nav/DoThisNextCard';
+import { OnboardingChecklistCard } from '@/components/nav/OnboardingChecklistCard';
+import { listExpiringEwayBillsForFirm } from '@/lib/eway/queries';
+import { summarizeCockpitEwayAlerts } from '@/lib/eway/expiry';
+import { listGstr3bAlertsForFirm } from '@/lib/gstr3b/queries';
+import { getAccountantShellContext } from '@/lib/nav/queries';
 import { CockpitLoadingSkeleton } from './loading';
 
 export const instant = false;
@@ -130,9 +138,47 @@ async function CockpitDynamicContent() {
     trials = data.trials;
   }
 
+  const [ewayBills, gstr3bAlerts, shellContext] = await Promise.all([
+    withDemoTimeout(listExpiringEwayBillsForFirm(firmId), () => [], 1500),
+    withDemoTimeout(listGstr3bAlertsForFirm(firmId), () => [], 1500),
+    withDemoTimeout(
+      getAccountantShellContext(firmId),
+      () => ({
+        badges: { billsToReview: 0, openCases: 0, expiringEway: 0, gstr3bPending: 0 },
+        primaryClientId: null,
+        clients: [],
+        bills: [],
+        cases: [],
+        nextActions: [],
+        checklistSignals: {
+          clientsCount: 0,
+          invitedOwnersCount: 0,
+          billsUploadedCount: 0,
+          billsReviewedCount: 0,
+          gstr2bImportedCount: 0,
+          reconRunsCount: 0,
+          exportsOr3bCount: 0,
+          supplierCasesCount: 0,
+        },
+      }),
+      1500
+    ),
+  ]);
+  const ewaySummary = summarizeCockpitEwayAlerts(ewayBills);
+
   // 4. Render Cockpit overview components:
-  // - <DeadlineCountdownStrip summary={overview.summary} />
-  // - <CapacityBanner trials={trials} /> (hidden if zero trials)
-  // - <ClientUrgencyList clients={overview.clients} />
-  return <CockpitOverview overview={overview} trials={trials} />;
+  // - <DoThisNextCard /> (top 3 actions across clients)
+  // - <OnboardingChecklistCard /> (guided setup progress)
+  // - <Gstr3bAlertsBanner alerts={gstr3bAlerts} />
+  // - <EwayExpiryBanner summary={ewaySummary} />
+  // - <CockpitOverview /> (DeadlineCountdownStrip, CapacityBanner, ClientUrgencyList)
+  return (
+    <div className="space-y-6">
+      <DoThisNextCard actions={shellContext.nextActions} />
+      <OnboardingChecklistCard signals={shellContext.checklistSignals} />
+      <Gstr3bAlertsBanner alerts={gstr3bAlerts} />
+      <EwayExpiryBanner summary={ewaySummary} />
+      <CockpitOverview overview={overview} trials={trials} />
+    </div>
+  );
 }

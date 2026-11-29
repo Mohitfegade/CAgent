@@ -10,6 +10,7 @@ import { getClientById } from '@/lib/clients/queries';
 import { ClientHeader } from '@/components/clients/ClientHeader';
 import { DetailTabs } from '@/components/clients/DetailTabs';
 import { ReconciliationManager } from '@/components/recon/ReconciliationManager';
+import { ContextualEmptyState } from '@/components/nav/ContextualEmptyState';
 import type { ReconItemDetail } from '@/components/recon';
 import { getLatestReconciliationRun, getReconciliationRunItems } from '@/lib/recon/run';
 import { getGstr2bImports, type Gstr2bImportListItem } from '@/lib/gstr2b/queries';
@@ -145,6 +146,19 @@ async function ReconciliationContent({
         isFirmAdmin={isFirmAdmin}
         initialTab="reconciliation"
       >
+        {imports.length === 0 && !latestRun && (
+          <div className="mb-6">
+            <ContextualEmptyState
+              featureId="itc-reconciliation"
+              clientId={id}
+              clientContext={{
+                hasClient: true,
+                gstr2bCount: imports.length,
+                reviewedBillsCount: items.length,
+              }}
+            />
+          </div>
+        )}
         <ReconciliationManager
           clientId={id}
           clientGstin={client.gstin}

@@ -22,9 +22,13 @@ function PortalNavContent({
   const { t, language, setLanguage } = useTranslation();
   const homeHref = `/portal${clientQuery}`;
   const billsHref = `/portal/bills${clientQuery}`;
+  const ewayHref = `/portal/eway${clientQuery}`;
+  const taxSummaryHref = `/portal/tax-summary${clientQuery}`;
 
   const isHomeActive = pathname === '/portal';
   const isBillsActive = pathname?.startsWith('/portal/bills') ?? false;
+  const isEwayActive = pathname?.startsWith('/portal/eway') ?? false;
+  const isTaxSummaryActive = pathname?.startsWith('/portal/tax-summary') ?? false;
 
   return (
     <>
@@ -53,6 +57,7 @@ function PortalNavContent({
       >
         <Link
           href={homeHref}
+          data-tour-id="tour-portal-home"
           aria-current={isHomeActive ? 'page' : undefined}
           className={`inline-flex items-center justify-center min-h-[48px] px-4 py-2 rounded-lg text-sm sm:text-base transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
             isHomeActive
@@ -64,6 +69,7 @@ function PortalNavContent({
         </Link>
         <Link
           href={billsHref}
+          data-tour-id="tour-portal-bills"
           aria-current={isBillsActive ? 'page' : undefined}
           className={`inline-flex items-center justify-center min-h-[48px] px-4 py-2 rounded-lg text-sm sm:text-base transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
             isBillsActive
@@ -72,6 +78,30 @@ function PortalNavContent({
           }`}
         >
           {t('nav.bills')}
+        </Link>
+        <Link
+          href={ewayHref}
+          data-tour-id="tour-portal-eway"
+          aria-current={isEwayActive ? 'page' : undefined}
+          className={`inline-flex items-center justify-center min-h-[48px] px-4 py-2 rounded-lg text-sm sm:text-base transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+            isEwayActive
+              ? 'bg-surface border border-line text-ink font-semibold'
+              : 'border border-transparent text-ink font-medium hover:bg-surface hover:border-line'
+          }`}
+        >
+          E-Way
+        </Link>
+        <Link
+          href={taxSummaryHref}
+          data-tour-id="tour-portal-tax-summary"
+          aria-current={isTaxSummaryActive ? 'page' : undefined}
+          className={`inline-flex items-center justify-center min-h-[48px] px-4 py-2 rounded-lg text-sm sm:text-base transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+            isTaxSummaryActive
+              ? 'bg-surface border border-line text-ink font-semibold'
+              : 'border border-transparent text-ink font-medium hover:bg-surface hover:border-line'
+          }`}
+        >
+          Tax Summary
         </Link>
       </nav>
 

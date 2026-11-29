@@ -416,3 +416,10 @@ export function getDevRawClientById(id: string): RawDevClient | null {
   assertDemoMode();
   return BASE_RAW_DEV_CLIENTS.find((c) => c.id === id) || null;
 }
+
+
+// --- Tour Demo Presets (Lane L) ---
+// Use ?demoTour=mid to start mid-tour at stop 4 (bill-review for CA, portal-bills for Owner)
+// Use ?demoTour=whats_new to trigger the What's New mini-tour against registryVersionSeen='2026.11.29.1'
+// Use ?demoTour=fresh to preview the first-login auto-start welcome prompt
+// These presets are supported client-side by InteractiveAppTour and server-side by buildDemoTourSeed / getUserTourProgress in src/lib/tour/queries.ts

@@ -14,6 +14,8 @@ import {
   type RawRateRuleRow,
 } from '@/lib/rules/lookup';
 import { RulesManager } from './RulesManager';
+import { getFeatureUsageSummary } from '@/lib/nav/usage';
+import { FeatureUsageTelemetry } from '@/components/nav/FeatureUsageTelemetry';
 
 export const metadata = {
   title: 'Statutory Rules & Tariffs | GST Saathi Platform Admin',
@@ -88,7 +90,14 @@ async function AdminRulesContent() {
   if (isDemo && !hasAuthCookie) {
     params = getFallbackRuleParams();
     rates = getFallbackRateRules();
-    return <RulesManager initialParams={params} initialRates={rates} />;
+    const usageRows = await getFeatureUsageSummary();
+
+    return (
+      <div className="space-y-10">
+        <RulesManager initialParams={params} initialRates={rates} />
+        <FeatureUsageTelemetry rows={usageRows} />
+      </div>
+    );
   }
 
   try {
@@ -155,7 +164,14 @@ async function AdminRulesContent() {
     }
   }
 
-  return <RulesManager initialParams={params} initialRates={rates} />;
+  const usageRows = await getFeatureUsageSummary();
+
+  return (
+    <div className="space-y-10">
+      <RulesManager initialParams={params} initialRates={rates} />
+      <FeatureUsageTelemetry rows={usageRows} />
+    </div>
+  );
 }
 
 export default function AdminRulesPage() {
