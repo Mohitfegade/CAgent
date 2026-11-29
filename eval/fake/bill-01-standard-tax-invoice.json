@@ -1,0 +1,85 @@
+{
+  "id": "bill-01-standard-tax-invoice",
+  "title": "Clean Intra-State Tax Invoice (18% GST)",
+  "description": "Standard intra-state B2B tax invoice with matching CGST (9%) and SGST (9%), valid GSTINs, single line item, and exact arithmetic.",
+  "category": "intra_state_standard",
+  "raw_input": {
+    "document_type": "application/pdf",
+    "ocr_text": "TAX INVOICE\nApex Technologies Private Limited\nPlot 42, Hinjewadi Phase 1, Pune, Maharashtra 411057\nGSTIN: 27AABCS1429B1ZU\nState: Maharashtra (Code: 27)\n\nBilled To:\nMetro Retail Solutions LLP\nShop 12, Phoenix Marketcity, Kurla West, Mumbai, Maharashtra 400070\nGSTIN: 27AACCG1122C1ZD\nState: Maharashtra (Code: 27)\n\nInvoice No: INV-2026-0842\nInvoice Date: 15/10/2026\nPlace of Supply: 27-Maharashtra\n\nSr  Description                          HSN/SAC  Qty  Rate       Taxable     CGST(9%)  SGST(9%)  Total\n1   Enterprise Cloud Server Maintenance  998313   1    10,000.00  10,000.00   900.00    900.00    11,800.00\n\nSubtotal: ₹10,000.00\nCGST (9.00%): ₹900.00\nSGST (9.00%): ₹900.00\nIGST (0.00%): ₹0.00\nRound Off: ₹0.00\nGrand Total: ₹11,800.00\nAmount in words: Eleven Thousand Eight Hundred Rupees Only"
+  },
+  "raw_extracted": {
+    "supplier_name": { "value": "Apex Technologies Private Limited", "confidence": 0.98 },
+    "supplier_gstin": { "value": "27AABCS1429B1ZU", "confidence": 0.99 },
+    "supplier_address": { "value": "Plot 42, Hinjewadi Phase 1, Pune, Maharashtra 411057", "confidence": 0.95 },
+    "buyer_name": { "value": "Metro Retail Solutions LLP", "confidence": 0.97 },
+    "buyer_gstin": { "value": "27AACCG1122C1ZD", "confidence": 0.99 },
+    "invoice_no": { "value": "INV-2026-0842", "confidence": 0.99 },
+    "invoice_date": { "value": "15/10/2026", "confidence": 0.98 },
+    "place_of_supply": { "value": "27", "confidence": 0.97 },
+    "is_tax_invoice": { "value": true, "confidence": 0.99 },
+    "is_bill_of_supply": { "value": false, "confidence": 0.99 },
+    "is_credit_note": { "value": false, "confidence": 0.99 },
+    "taxable_value": { "value": 10000.00, "confidence": 0.99 },
+    "cgst": { "value": 900.00, "confidence": 0.99 },
+    "sgst": { "value": 900.00, "confidence": 0.99 },
+    "igst": { "value": 0.00, "confidence": 0.99 },
+    "cess": { "value": 0.00, "confidence": 0.99 },
+    "round_off": { "value": 0.00, "confidence": 0.99 },
+    "total": { "value": 11800.00, "confidence": 0.99 },
+    "line_items": [
+      {
+        "item_description": { "value": "Enterprise Cloud Server Maintenance", "confidence": 0.98 },
+        "hsn_code": { "value": "998313", "confidence": 0.97 },
+        "quantity": { "value": 1, "confidence": 0.99 },
+        "unit_price": { "value": 10000.00, "confidence": 0.98 },
+        "taxable_value": { "value": 10000.00, "confidence": 0.99 },
+        "gst_rate": { "value": 18, "confidence": 0.99 },
+        "cgst_amount": { "value": 900.00, "confidence": 0.99 },
+        "sgst_amount": { "value": 900.00, "confidence": 0.99 },
+        "igst_amount": { "value": 0.00, "confidence": 0.99 },
+        "cess_amount": { "value": 0.00, "confidence": 0.99 },
+        "total_amount": { "value": 11800.00, "confidence": 0.99 }
+      }
+    ]
+  },
+  "ground_truth": {
+    "supplier_name": "Apex Technologies Private Limited",
+    "supplier_gstin": "27AABCS1429B1ZU",
+    "supplier_address": "Plot 42, Hinjewadi Phase 1, Pune, Maharashtra 411057",
+    "buyer_name": "Metro Retail Solutions LLP",
+    "buyer_gstin": "27AACCG1122C1ZD",
+    "invoice_no": "INV-2026-0842",
+    "invoice_date": "2026-10-15",
+    "place_of_supply": "27",
+    "is_tax_invoice": true,
+    "is_bill_of_supply": false,
+    "is_credit_note": false,
+    "taxable_value": 10000.00,
+    "cgst": 900.00,
+    "sgst": 900.00,
+    "igst": 0.00,
+    "cess": 0.00,
+    "round_off": 0.00,
+    "total": 11800.00,
+    "line_items": [
+      {
+        "line_number": 1,
+        "item_description": "Enterprise Cloud Server Maintenance",
+        "hsn_code": "998313",
+        "quantity": 1,
+        "unit_price": 10000.00,
+        "taxable_value": 10000.00,
+        "gst_rate": 18,
+        "cgst_amount": 900.00,
+        "sgst_amount": 900.00,
+        "igst_amount": 0.00,
+        "cess_amount": 0.00,
+        "total_amount": 11800.00
+      }
+    ],
+    "expected_flags": [],
+    "expected_status": "draft",
+    "expected_confidence_min": 0.95,
+    "routing_reason": "Clean statutory tax invoice with perfect arithmetic and high confidence >= 0.92"
+  }
+}

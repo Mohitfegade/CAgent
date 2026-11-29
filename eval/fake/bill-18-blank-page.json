@@ -1,0 +1,44 @@
+{
+  "id": "bill-18-blank-page",
+  "title": "Adversarial Blank Scanned Page",
+  "description": "Blank or noisy scanned page containing no valid invoice text, no GSTIN, no line items. Must be rejected gracefully without crashing, flagged as low_confidence or no_content_detected and routed to review.",
+  "category": "blank_scanned_page",
+  "raw_input": {
+    "document_type": "application/pdf",
+    "ocr_text": "   \n\n\f   ... --- ...   \n\n"
+  },
+  "raw_extracted": {
+    "supplier_name": { "value": null, "confidence": 0.0 },
+    "supplier_gstin": { "value": null, "confidence": 0.0 },
+    "supplier_address": { "value": null, "confidence": 0.0 },
+    "buyer_name": { "value": null, "confidence": 0.0 },
+    "buyer_gstin": { "value": null, "confidence": 0.0 },
+    "invoice_no": { "value": null, "confidence": 0.0 },
+    "invoice_date": { "value": null, "confidence": 0.0 },
+    "place_of_supply": { "value": null, "confidence": 0.0 },
+    "is_tax_invoice": { "value": false, "confidence": 0.1 },
+    "is_bill_of_supply": { "value": false, "confidence": 0.1 },
+    "is_credit_note": { "value": false, "confidence": 0.1 },
+    "taxable_value": { "value": 0.0, "confidence": 0.0 },
+    "cgst": { "value": 0.0, "confidence": 0.0 },
+    "sgst": { "value": 0.0, "confidence": 0.0 },
+    "igst": { "value": 0.0, "confidence": 0.0 },
+    "cess": { "value": 0.0, "confidence": 0.0 },
+    "round_off": { "value": 0.0, "confidence": 0.0 },
+    "total": { "value": 0.0, "confidence": 0.0 },
+    "line_items": []
+  },
+  "ground_truth": {
+    "supplier_name": null,
+    "supplier_gstin": null,
+    "invoice_no": null,
+    "invoice_date": null,
+    "taxable_value": 0.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 0.0,
+    "total": 0.0,
+    "expected_status": "needs_review",
+    "expected_flags": ["low_confidence", "missing_supplier_gstin", "missing_invoice_number"]
+  }
+}

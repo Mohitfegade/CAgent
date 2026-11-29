@@ -1,0 +1,35 @@
+[
+  {
+    "key": "ims_deemed_acceptance_day",
+    "value": 14,
+    "effective_from": "2024-10-14",
+    "effective_to": null,
+    "source_ref": "RULE-10: GSTN IMS Advisory & CGST Rule 60(7)",
+    "citation": "CGST Rule 60(7) / GSTN IMS Advisory (Oct/Nov 2024)",
+    "description": "Invoices with no action in IMS are treated as accepted when GSTR-2B is generated on the 14th of the month.",
+    "verified_by_ca": false,
+    "status": "UNVERIFIED"
+  },
+  {
+    "key": "pending_cap_periods",
+    "value": 1,
+    "effective_from": "2024-10-14",
+    "effective_to": null,
+    "source_ref": "RULE-11: GSTN IMS Advisory & FAQs for Monthly filers",
+    "citation": "GSTN IMS Advisory & FAQ No. 18 (Oct 2024)",
+    "description": "Pending status in IMS is capped at one tax period for credit notes and amendments. Cannot be deferred indefinitely.",
+    "verified_by_ca": false,
+    "status": "UNVERIFIED"
+  },
+  {
+    "key": "pending_cap_periods_qrmp",
+    "value": 1,
+    "effective_from": "2024-10-14",
+    "effective_to": null,
+    "source_ref": "RULE-11: GSTN IMS Advisory & FAQs for QRMP filers",
+    "citation": "GSTN IMS Advisory & FAQ No. 19 (Oct 2024)",
+    "description": "Pending status in IMS is capped at one quarter for QRMP filers for credit notes and amendments.",
+    "verified_by_ca": false,
+    "status": "UNVERIFIED"
+  }
+]

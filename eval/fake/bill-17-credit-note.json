@@ -1,0 +1,61 @@
+{
+  "id": "bill-17-credit-note",
+  "title": "Adversarial Credit Note (Post-Sale Rate Difference)",
+  "description": "Credit Note issued under Section 34 of CGST Act for price reduction / volume discount against previous invoice INV-2026-9021. Must be recognized with is_credit_note=true and routed to review to prevent ITC over-claim.",
+  "category": "credit_note",
+  "raw_input": {
+    "document_type": "application/pdf",
+    "ocr_text": "CREDIT NOTE / ADJUSTMENT VOUCHER\n(Issued under Section 34 of the CGST Act, 2017)\n\nShree Ganesh Logistics & Trading Co.\nWarehouse 5, MIDC Taloja, Raigad, Maharashtra 410208\nGSTIN: 27AAACS8921M1Z1\nState: Maharashtra (Code: 27)\n\nBilled To:\nMetro Retail Solutions LLP\nShop 12, Phoenix Marketcity, Kurla West, Mumbai, Maharashtra 400070\nGSTIN: 27AACCG1122C1ZD\nState: Maharashtra (Code: 27)\n\nCredit Note Number: CRN-2026-088\nCredit Note Date: 28/10/2026\nOriginal Invoice Ref: INV-2026-9021 dated 02/10/2026\nNature of Adjustment: Post-sale price rebate on bulk industrial packaging\n\nSr  Description                   HSN     Qty  Unit Rate  Taxable (₹)  CGST(9%)  SGST(9%)  Total (₹)\n1   Rate rebate on packing crates 392310  1    1500.00    1,500.00     135.00    135.00    1,770.00\n\nTotal Taxable Value: ₹1,500.00\nCGST (9%): ₹135.00\nSGST (9%): ₹135.00\nTotal Credit Adjustment: ₹1,770.00\nAmount in words: One Thousand Seven Hundred Seventy Rupees Only"
+  },
+  "raw_extracted": {
+    "supplier_name": { "value": "Shree Ganesh Logistics & Trading Co.", "confidence": 0.98 },
+    "supplier_gstin": { "value": "27AAACS8921M1Z1", "confidence": 0.99 },
+    "supplier_address": { "value": "Warehouse 5, MIDC Taloja, Raigad, Maharashtra 410208", "confidence": 0.95 },
+    "buyer_name": { "value": "Metro Retail Solutions LLP", "confidence": 0.97 },
+    "buyer_gstin": { "value": "27AACCG1122C1ZD", "confidence": 0.99 },
+    "invoice_no": { "value": "CRN-2026-088", "confidence": 0.98 },
+    "invoice_date": { "value": "28/10/2026", "confidence": 0.97 },
+    "place_of_supply": { "value": "27", "confidence": 0.96 },
+    "is_tax_invoice": { "value": false, "confidence": 0.99 },
+    "is_bill_of_supply": { "value": false, "confidence": 0.99 },
+    "is_credit_note": { "value": true, "confidence": 0.99 },
+    "taxable_value": { "value": 1500.00, "confidence": 0.99 },
+    "cgst": { "value": 135.00, "confidence": 0.99 },
+    "sgst": { "value": 135.00, "confidence": 0.99 },
+    "igst": { "value": 0.00, "confidence": 0.99 },
+    "cess": { "value": 0.00, "confidence": 0.99 },
+    "round_off": { "value": 0.00, "confidence": 0.99 },
+    "total": { "value": 1770.00, "confidence": 0.99 },
+    "line_items": [
+      {
+        "item_description": { "value": "Rate rebate on packing crates", "confidence": 0.97 },
+        "hsn_code": { "value": "392310", "confidence": 0.95 },
+        "quantity": { "value": 1, "confidence": 0.98 },
+        "unit_price": { "value": 1500.00, "confidence": 0.98 },
+        "taxable_value": { "value": 1500.00, "confidence": 0.99 },
+        "cgst_rate": { "value": 9.0, "confidence": 0.99 },
+        "cgst_amount": { "value": 135.00, "confidence": 0.99 },
+        "sgst_rate": { "value": 9.0, "confidence": 0.99 },
+        "sgst_amount": { "value": 135.00, "confidence": 0.99 },
+        "igst_rate": { "value": 0.0, "confidence": 0.99 },
+        "igst_amount": { "value": 0.00, "confidence": 0.99 },
+        "total_amount": { "value": 1770.00, "confidence": 0.99 }
+      }
+    ]
+  },
+  "ground_truth": {
+    "supplier_name": "Shree Ganesh Logistics & Trading Co.",
+    "supplier_gstin": "27AAACS8921M1Z1",
+    "invoice_no": "CRN-2026-088",
+    "invoice_date": "2026-10-28",
+    "taxable_value": 1500.00,
+    "cgst": 135.00,
+    "sgst": 135.00,
+    "igst": 0.00,
+    "total": 1770.00,
+    "is_credit_note": true,
+    "is_tax_invoice": false,
+    "expected_status": "needs_review",
+    "expected_flags": ["credit_note_detected"]
+  }
+}

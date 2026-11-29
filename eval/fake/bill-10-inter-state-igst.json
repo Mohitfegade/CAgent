@@ -1,0 +1,85 @@
+{
+  "id": "bill-10-inter-state-igst",
+  "title": "Inter-State B2B Tax Invoice with IGST (Gujarat to Maharashtra)",
+  "description": "Inter-state supply from Gujarat supplier (State Code 24) to Maharashtra buyer (State Code 27) with IGST (18%) and zero CGST/SGST. Validates that statutory state-tax rules correctly permit IGST when supplier state differs from place of supply.",
+  "category": "inter_state_igst",
+  "raw_input": {
+    "document_type": "application/pdf",
+    "ocr_text": "TAX INVOICE\nGujarat Plastic Industrial Moulds Ltd\nPlot 104, GIDC Estate, Vatva, Ahmedabad, Gujarat 382445\nGSTIN: 24AABCG8899G1Z6\nState: Gujarat (Code: 24)\n\nBilled To:\nMetro Retail Solutions LLP\nShop 12, Phoenix Marketcity, Kurla West, Mumbai, Maharashtra 400070\nGSTIN: 27AACCG1122C1ZD\nState: Maharashtra (Code: 27)\n\nInvoice No: GPIM-2026-302\nDate: 26/10/2026\nPlace of Supply: 27-Maharashtra\n\nSr  Item Description                          HSN   Qty  Rate (₹)  Taxable (₹)  IGST(18%)  CGST  SGST  Total (₹)\n1   Industrial Polymer Storage Crates (Heavy) 3923  50   400.00    20,000.00    3,600.00   0.00  0.00  23,600.00\n\nTaxable Subtotal: ₹20,000.00\nCGST: ₹0.00\nSGST: ₹0.00\nIGST (18.00%): ₹3,600.00\nRound Off: ₹0.00\nGrand Total: ₹23,600.00\nAmount in words: Twenty Three Thousand Six Hundred Rupees Only"
+  },
+  "raw_extracted": {
+    "supplier_name": { "value": "Gujarat Plastic Industrial Moulds Ltd", "confidence": 0.98 },
+    "supplier_gstin": { "value": "24AABCG8899G1Z6", "confidence": 0.99 },
+    "supplier_address": { "value": "Plot 104, GIDC Estate, Vatva, Ahmedabad, Gujarat 382445", "confidence": 0.95 },
+    "buyer_name": { "value": "Metro Retail Solutions LLP", "confidence": 0.97 },
+    "buyer_gstin": { "value": "27AACCG1122C1ZD", "confidence": 0.99 },
+    "invoice_no": { "value": "GPIM-2026-302", "confidence": 0.99 },
+    "invoice_date": { "value": "26/10/2026", "confidence": 0.98 },
+    "place_of_supply": { "value": "27", "confidence": 0.97 },
+    "is_tax_invoice": { "value": true, "confidence": 0.99 },
+    "is_bill_of_supply": { "value": false, "confidence": 0.99 },
+    "is_credit_note": { "value": false, "confidence": 0.99 },
+    "taxable_value": { "value": 20000.00, "confidence": 0.99 },
+    "cgst": { "value": 0.00, "confidence": 0.99 },
+    "sgst": { "value": 0.00, "confidence": 0.99 },
+    "igst": { "value": 3600.00, "confidence": 0.99 },
+    "cess": { "value": 0.00, "confidence": 0.99 },
+    "round_off": { "value": 0.00, "confidence": 0.99 },
+    "total": { "value": 23600.00, "confidence": 0.99 },
+    "line_items": [
+      {
+        "item_description": { "value": "Industrial Polymer Storage Crates (Heavy)", "confidence": 0.98 },
+        "hsn_code": { "value": "3923", "confidence": 0.96 },
+        "quantity": { "value": 50, "confidence": 0.99 },
+        "unit_price": { "value": 400.00, "confidence": 0.98 },
+        "taxable_value": { "value": 20000.00, "confidence": 0.99 },
+        "gst_rate": { "value": 18, "confidence": 0.99 },
+        "cgst_amount": { "value": 0.00, "confidence": 0.99 },
+        "sgst_amount": { "value": 0.00, "confidence": 0.99 },
+        "igst_amount": { "value": 3600.00, "confidence": 0.99 },
+        "cess_amount": { "value": 0.00, "confidence": 0.99 },
+        "total_amount": { "value": 23600.00, "confidence": 0.99 }
+      }
+    ]
+  },
+  "ground_truth": {
+    "supplier_name": "Gujarat Plastic Industrial Moulds Ltd",
+    "supplier_gstin": "24AABCG8899G1Z6",
+    "supplier_address": "Plot 104, GIDC Estate, Vatva, Ahmedabad, Gujarat 382445",
+    "buyer_name": "Metro Retail Solutions LLP",
+    "buyer_gstin": "27AACCG1122C1ZD",
+    "invoice_no": "GPIM-2026-302",
+    "invoice_date": "2026-10-26",
+    "place_of_supply": "27",
+    "is_tax_invoice": true,
+    "is_bill_of_supply": false,
+    "is_credit_note": false,
+    "taxable_value": 20000.00,
+    "cgst": 0.00,
+    "sgst": 0.00,
+    "igst": 3600.00,
+    "cess": 0.00,
+    "round_off": 0.00,
+    "total": 23600.00,
+    "line_items": [
+      {
+        "line_number": 1,
+        "item_description": "Industrial Polymer Storage Crates (Heavy)",
+        "hsn_code": "3923",
+        "quantity": 50,
+        "unit_price": 400.00,
+        "taxable_value": 20000.00,
+        "gst_rate": 18,
+        "cgst_amount": 0.00,
+        "sgst_amount": 0.00,
+        "igst_amount": 3600.00,
+        "cess_amount": 0.00,
+        "total_amount": 23600.00
+      }
+    ],
+    "expected_flags": [],
+    "expected_status": "draft",
+    "expected_confidence_min": 0.95,
+    "routing_reason": "Inter-state supply (24 -> 27) with 18% IGST correctly conforms to statutory interstate tax rules"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "bill-08-discount-before-tax",
+  "title": "Trade Discount Deducted Before Tax (Section 15 CGST)",
+  "description": "Invoice featuring a 10% trade discount deducted from gross value prior to GST computation as prescribed under Section 15(3)(a) of the CGST Act. Verifies pipeline correctly resolves taxable value as net discounted base rather than gross value.",
+  "category": "trade_discount",
+  "raw_input": {
+    "document_type": "application/pdf",
+    "ocr_text": "TAX INVOICE\nVardhman Wholesale Textiles Ltd\nSector 19, Vashi, Navi Mumbai 400703\nGSTIN: 27AABCV7766V1Z2\n\nBilled To:\nMetro Retail Solutions LLP\nShop 12, Phoenix Marketcity, Kurla West, Mumbai 400070\nGSTIN: 27AACCG1122C1ZD\n\nInvoice No: VWT-2026-4401\nDate: 22/10/2026\nPlace of Supply: 27-Maharashtra\n\nItem Description                     HSN   Qty  Rate (₹)   Gross (₹)   Trade Disc (10%)  Taxable (₹)  CGST(2.5%)  SGST(2.5%)  Total (₹)\nCotton Uniform Fabric Roll (100m)    5208  1    10,000.00  10,000.00   -1,000.00         9,000.00     225.00      225.00      9,450.00\n\nGross Total: ₹10,000.00\nLess Discount: ₹1,000.00\nNet Taxable Amount: ₹9,000.00\nCGST (2.5%): ₹225.00\nSGST (2.5%): ₹225.00\nIGST (0.0%): ₹0.00\nGrand Total: ₹9,450.00"
+  },
+  "raw_extracted": {
+    "supplier_name": { "value": "Vardhman Wholesale Textiles Ltd", "confidence": 0.98 },
+    "supplier_gstin": { "value": "27AABCV7766V1Z2", "confidence": 0.99 },
+    "supplier_address": { "value": "Sector 19, Vashi, Navi Mumbai 400703", "confidence": 0.95 },
+    "buyer_name": { "value": "Metro Retail Solutions LLP", "confidence": 0.97 },
+    "buyer_gstin": { "value": "27AACCG1122C1ZD", "confidence": 0.99 },
+    "invoice_no": { "value": "VWT-2026-4401", "confidence": 0.99 },
+    "invoice_date": { "value": "22/10/2026", "confidence": 0.98 },
+    "place_of_supply": { "value": "27", "confidence": 0.96 },
+    "is_tax_invoice": { "value": true, "confidence": 0.99 },
+    "is_bill_of_supply": { "value": false, "confidence": 0.99 },
+    "is_credit_note": { "value": false, "confidence": 0.99 },
+    "taxable_value": { "value": 9000.00, "confidence": 0.99 },
+    "cgst": { "value": 225.00, "confidence": 0.99 },
+    "sgst": { "value": 225.00, "confidence": 0.99 },
+    "igst": { "value": 0.00, "confidence": 0.99 },
+    "cess": { "value": 0.00, "confidence": 0.99 },
+    "round_off": { "value": 0.00, "confidence": 0.99 },
+    "total": { "value": 9450.00, "confidence": 0.99 },
+    "line_items": [
+      {
+        "item_description": { "value": "Cotton Uniform Fabric Roll (100m)", "confidence": 0.97 },
+        "hsn_code": { "value": "5208", "confidence": 0.96 },
+        "quantity": { "value": 1, "confidence": 0.99 },
+        "unit_price": { "value": 9000.00, "confidence": 0.97 },
+        "taxable_value": { "value": 9000.00, "confidence": 0.99 },
+        "gst_rate": { "value": 5, "confidence": 0.99 },
+        "cgst_amount": { "value": 225.00, "confidence": 0.99 },
+        "sgst_amount": { "value": 225.00, "confidence": 0.99 },
+        "igst_amount": { "value": 0.00, "confidence": 0.99 },
+        "cess_amount": { "value": 0.00, "confidence": 0.99 },
+        "total_amount": { "value": 9450.00, "confidence": 0.99 }
+      }
+    ]
+  },
+  "ground_truth": {
+    "supplier_name": "Vardhman Wholesale Textiles Ltd",
+    "supplier_gstin": "27AABCV7766V1Z2",
+    "supplier_address": "Sector 19, Vashi, Navi Mumbai 400703",
+    "buyer_name": "Metro Retail Solutions LLP",
+    "buyer_gstin": "27AACCG1122C1ZD",
+    "invoice_no": "VWT-2026-4401",
+    "invoice_date": "2026-10-22",
+    "place_of_supply": "27",
+    "is_tax_invoice": true,
+    "is_bill_of_supply": false,
+    "is_credit_note": false,
+    "taxable_value": 9000.00,
+    "cgst": 225.00,
+    "sgst": 225.00,
+    "igst": 0.00,
+    "cess": 0.00,
+    "round_off": 0.00,
+    "total": 9450.00,
+    "line_items": [
+      {
+        "line_number": 1,
+        "item_description": "Cotton Uniform Fabric Roll (100m)",
+        "hsn_code": "5208",
+        "quantity": 1,
+        "unit_price": 9000.00,
+        "taxable_value": 9000.00,
+        "gst_rate": 5,
+        "cgst_amount": 225.00,
+        "sgst_amount": 225.00,
+        "igst_amount": 0.00,
+        "cess_amount": 0.00,
+        "total_amount": 9450.00
+      }
+    ],
+    "expected_flags": [],
+    "expected_status": "draft",
+    "expected_confidence_min": 0.95,
+    "routing_reason": "Trade discount correctly deducted before GST calculation; line math and totals reconcile perfectly"
+  }
+}

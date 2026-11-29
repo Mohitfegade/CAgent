@@ -1,0 +1,13 @@
+[
+  {
+    "key": "plausible_rate_list",
+    "value": [0, 0.25, 3, 5, 12, 18, 28, 40],
+    "effective_from": "2017-07-01",
+    "effective_to": null,
+    "source_ref": "RULE-04: Section 9 CGST Act tariff slabs",
+    "citation": "Section 9 CGST Act, 2017 (GST rate brackets 0%, 0.25%, 3%, 5%, 12%, 18%, 28%, and 40% provisional/cess slab)",
+    "description": "Statutory GST tariff rates recognized across Indian goods and service schedules, including 0.25% (rough diamonds/precious stones), 3% (gold/bullion), and 40% (provisional luxury/cess bracket).",
+    "verified_by_ca": false,
+    "status": "UNVERIFIED"
+  }
+]

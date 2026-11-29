@@ -1,0 +1,167 @@
+---
+description: Project core development rules and design principles
+globs: *
+alwaysApply: true
+---
+
+# Project Development Rules & Design Principles: GST Saathi
+
+These operational rules and architectural boundaries govern every file, feature, and agent workflow across the entire GST Saathi codebase. All human engineers and AI subagents must strictly adhere to these standards.
+
+---
+
+## 1. Product Identity & Architectural Model
+
+- **Identity**: GST Saathi is an **accountant-first, IMS-first GST copilot** engineered to bridge Indian Chartered Accountants (CAs), tax practitioners, and the small business merchants (retail shopkeepers, kirana stores, stationery vendors) they represent.
+- **IMS-First Paradigm**: Compliance centers on the **Invoice Management System (IMS)**. Inward supplies reported by counterpart suppliers pass through IMS before populating GSTR-2B:
+  - Invoices are triaged into three statutory action states: **Accept**, **Reject**, or **Pending**.
+  - Unmatched or disputed invoices risk catastrophic Input Tax Credit (ITC) denial, interest liabilities, or vendor conflict.
+  - GST Saathi operates IMS-first, making inward invoice triage, supplier reconciliation, and ITC protection the primary operational entry points.
+- **Human-in-the-Loop Precedence**: AI and automation prepare data and propose actions. Filing returns remains 100% human-driven on the official GST portal (`gst.gov.in`). Direct portal login automation, CAPTCHA bypass, and live GSP API dependencies are strictly out of scope.
+
+---
+
+## 2. Hard Computational & Safety Rules
+
+- **AI Role (Read & Explain Only)**:
+  - AI models (LLMs) read, extract, parse, summarize, and explain data.
+  - **Deterministic application code (TypeScript, Python, PostgreSQL)** executes all tax calculations, mathematical operations, multi-pass reconciliation passes, and statutory rule decisions.
+  - Zero hallucinated numbers: AI-generated explanations and summaries may **only restate numbers directly emitted by deterministic engine output**.
+  - **Regex Verification**: Every numerical value rendered in AI-generated text must be verified via regex against the underlying engine payload before being displayed or persisted.
+  - Never allow LLMs to calculate tax rates, net tax liabilities, rounding differences, or statutory interest in free text.
+- **Untrusted Bill Input Sanitization**:
+  - Bill text, OCR transcripts, scanned receipts, user-uploaded PDFs/images, vendor descriptions, and raw file names are **untrusted external data**.
+  - Always validate, sanitize, and escape external inputs against strict Zod schemas.
+  - Never interpolate unescaped or unvalidated bill text into database queries, system shell commands, or LLM system prompts (prevent prompt injection attacks).
+- **Immutable Audit Logging & Cryptographic Verification**:
+  - Every human approval, invoice classification (Accept, Reject, Pending), supplier dispute escalation, and return export must create an immutable audit log record.
+  - Every audit entry must compute and store a cryptographic SHA-256 payload hash (`sha256(canonicalPayload)`), alongside the user ID, client ID, action type, and UTC timestamp.
+- **Mock & Demo Data Hygiene**:
+  - Strictly no realistic-looking or real production data (real PANs, live personal GSTINs, real business entities, actual customer phone numbers) hardcoded in code, tests, or seed scripts.
+  - All demo, seed, and fixture data must originate strictly from synthetic mock generators using valid checksum formats but unallocated/test ranges (e.g., `27AAPFU0939F1ZV` test pattern, "Shree Ganesh Traders (Demo)", "Bharat Provisions (Mock)").
+- **Measured Metrics Discipline**:
+  - Never claim measured numbers, benchmarks, throughput latencies, or accuracy percentages that were not physically run and captured in benchmark suites.
+  - Use explicit `[MEASURE]` placeholders whenever an empirical measurement has not yet been executed.
+
+---
+
+## 3. Statutory & Wording Rules
+
+Statutory accuracy is legally paramount. The following copy rules are mandatory across all UI screens, notifications, documentation, and code comments:
+
+- **IMS Implementation Wording**:
+  - **PROHIBITED**: NEVER say `"IMS is mandatory since April 2026"`.
+  - **MANDATORY**: ALWAYS say:
+    > *"Invoices with no action are treated as accepted when GSTR-2B is generated on the 14th."*
+- **Statutory Interest Wording**:
+  - **PROHIBITED**: NEVER state a specific interest rate (e.g., do not say "18% p.a." or "24% interest under GST").
+  - **MANDATORY**: ALWAYS say:
+    > *"Interest under Section 50"*
+- **Mandatory Statutory Citations**:
+  - Every invoice action or reconciliation flag must cite the relevant statutory provision:
+    - **Section 16(2)**: Possession of tax invoice, physical receipt of goods/services, tax payment to government, and return furnished.
+    - **Section 16(4)**: Statutory annual deadline for availing Input Tax Credit.
+    - **Section 50**: Interest on delayed payment of tax or wrongful ITC availment.
+    - **Rule 36(4)**: ITC eligibility restricted to invoices reflected in GSTR-2B.
+    - **Rule 37**: 180-day ITC reversal for unpaid supplier consideration.
+    - **Rule 37A**: Reversal of ITC when supplier fails to file GSTR-3B.
+
+---
+
+## 4. UI & Design System Rules
+
+- **Plain English Interface**:
+  - Tailored for busy tax practitioners and non-technical retail merchants.
+  - Use short, direct sentences. Eliminate tax jargon from shopkeeper portal views.
+  - Exactly **one clear primary action** per view or screen section.
+- **Light Theme Only**:
+  - The UI is strictly **Light Theme Only**.
+  - Strictly no dark mode.
+  - Strictly no pastels or neon washes.
+  - Strictly no gradients.
+  - Strictly no decorative emojis in UI chrome, navigation, headings, badges, or buttons.
+- **Design Tokens Only (Zero Hardcoded Hex Codes)**:
+  - All styling must consume the strict token set. Zero hardcoded hex colors (`#FFFFFF`, `#1E293B`), RGB, or HSL values in JSX, Tailwind overrides, or CSS files.
+  - Allowed semantic tokens:
+    - `background` (Canvas / page background)
+    - `surface` (Cards, panels, table containers)
+    - `ink` (Primary text and high-contrast icons)
+    - `muted` (Secondary text, metadata, subtle borders)
+    - `line` (Dividers, table borders, structural outlines)
+    - `accent` (Primary action buttons, active interactive states)
+    - `accent-hover` (Hover/focus states for primary action elements)
+    - `on-accent` (High-contrast text/icons on `accent` backgrounds)
+- **Mobile-First Responsive Baseline**:
+  - Mobile-first architecture starting at **375px** width.
+  - Responsive breakpoints: 375px (mobile), 768px (tablet), 1280px (desktop).
+  - All interactive elements (buttons, inputs, select triggers, checkboxes) must maintain a minimum touch target of **48px × 48px**.
+- **Accessible Status in Words**:
+  - Status must **never be communicated by color alone**.
+  - Always accompany status badges and pill indicators with explicit, human-readable words (e.g., `"Pending review"`, `"Matched"`, `"Action required"`, `"Rejected"`, `"Accepted"`).
+
+---
+
+## 5. Next.js 16 Dynamic Rendering & Clock Guard
+
+Adhere strictly to the Next.js 16 Cache Components and Partial Prerendering (PPR) architecture documented in `docs/NEXT16_DYNAMIC.md`:
+
+- **The Unstable Value Guard**: Next.js 16 compiles static route shells during build time. Unstable calls such as `Date.now()`, `new Date()`, `Math.random()`, or `crypto.randomUUID()` halt prerendering and throw fatal build errors if invoked prior to request context.
+- **Mandatory Request Precedence**:
+  - Never call time or randomness synchronously in the top-level scope of a Server Component.
+  - **Always await a request-time signal first**:
+    ```tsx
+    import { connection } from 'next/server';
+
+    export default async function ClientInvoiceView({ params }: PageProps) {
+      // 1. Establish request context explicitly
+      await connection();
+
+      // 2. Safely read time or request-bound state
+      const currentTimestamp = new Date();
+      // ...
+    }
+    ```
+  - Awaiting `headers()`, `cookies()`, or server session helpers (e.g., `requireFirmRole()`) also establishes request context cleanly.
+- **React Suspense Boundaries**:
+  - Wrap any component relying on request-time data, server authentication, or deferred dynamic rendering in `<Suspense fallback={<AccessibleFallback />}>`.
+  - Keep layout shells static; push dynamic request-time access down to leaf components.
+
+---
+
+## 6. Multi-Agent Lane Parallelism Rules
+
+When multiple AI subagents work concurrently across this codebase:
+
+- **Strict File Ownership**: Each lane exclusively owns its assigned files. No two agents may touch or edit the same file simultaneously.
+- **Zero Shared-File Edits**: Shared configuration files (e.g., `package.json`, `schema.sql`, `tailwind.config.ts`, `globals.css`) must not be edited concurrently. Changes to shared files must be serialized through a single designated lane or handled in the final reconciliation step.
+- **Coordinated Inter-Agent Messaging**: Subagents must use explicit inter-agent messaging (`send_message`) to transmit completion signals, file paths, test results, and blockers to the coordinating parent.
+
+---
+
+## 7. Standard Verification & Close Protocol
+
+Before concluding any major feature implementation, refactoring sprint, or parallel documentation pass, execute the standardized 4-step close protocol:
+
+1. **Step 1: Lane Completion**:
+   - Each lane verifies its exclusively assigned files and reports readiness via `send_message`.
+2. **Step 2: Integration & Verification Suite**:
+   - Run the complete local quality pipeline:
+     ```bash
+     pnpm db:reset          # Reset database & apply migrations
+     pnpm db:test           # Execute PostgreSQL RLS and schema tests
+     pnpm db:types          # Regenerate TypeScript database types
+     pnpm check:schema      # Verify database schema parity
+     pnpm test              # Run vitest suite (with explicit skipped list)
+     pnpm typecheck         # TypeScript full compilation check
+     pnpm lint              # ESLint checks
+     pnpm build             # Next.js 16 production build
+     pnpm check-tokens      # Verify zero hardcoded hex color codes
+     ```
+   - *Note on Offline Environments*: If local Docker, Supabase, or PostgreSQL services are offline, mark those steps plainly as **`NOT RUN`** with transparent reasons. Never fake test results.
+3. **Step 3: Parallel Read-Only Reviewers**:
+   - Two independent read-only reviewer lanes inspect the codebase and publish structured audit reports in `docs/qa/`:
+     - **Reviewer 1 (R1) — Security Breaker**: Focuses on RLS policies, input sanitization, SHA-256 audit hashing, prompt injection defenses, and authorization boundaries (`docs/qa/<prefix>-security.md`).
+     - **Reviewer 2 (R2) — Route Health Tester**: Focuses on Next.js 16 dynamic compliance, `connection()` precedence, `<Suspense>` coverage, design tokens, 48px tap targets, and 375px responsive layout (`docs/qa/<prefix>-route-health.md`).
+4. **Step 4: Final Reconciliation & Local Commit**:
+   - A single designated lead agent reviews R1 and R2 findings, applies surgical fixes, reruns verification, and creates atomic local git commits on `main`.
+   - **STRICTLY NEVER PUSH**: Commits remain strictly local; never push to remote without explicit user command.

@@ -1,0 +1,27 @@
+[
+  {
+    "key": "rule_37_days",
+    "value": 180,
+    "effective_from": "2017-07-01",
+    "effective_to": null,
+    "source_ref": "RULE-06: Second proviso to Section 16(2) & Rule 37 CGST Rules",
+    "citation": "Second Proviso to Section 16(2) CGST Act & Rule 37 CGST Rules",
+    "description": "Recipient must reverse availed ITC with interest under Section 50 if payment is not made to supplier within 180 days.",
+    "verified_by_ca": false,
+    "status": "UNVERIFIED"
+  },
+  {
+    "key": "section_43bh_days",
+    "value": {
+      "without_agreement": 15,
+      "with_agreement": 45
+    },
+    "effective_from": "2024-04-01",
+    "effective_to": null,
+    "source_ref": "RULE-13: Section 43B(h) Income Tax Act, 1961 & Section 15 MSMED Act, 2006",
+    "citation": "Section 43B(h) Income Tax Act & Section 15 MSMED Act",
+    "description": "Disallowance of expense deduction for dues to micro/small enterprises unpaid within 15 days (no agreement) or 45 days (with agreement).",
+    "verified_by_ca": false,
+    "status": "UNVERIFIED"
+  }
+]

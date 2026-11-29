@@ -1,0 +1,85 @@
+{
+  "id": "bill-14-swapped-gstin-digits",
+  "title": "Supplier GSTIN with Transposed Digits (Checksum Failure)",
+  "description": "B2B invoice where supplier GSTIN has swapped digits (27AABCS4129B1ZU instead of 27AABCS1429B1ZU, swapping '14' to '41'). Modulo-36 Luhn checksum validation fails, raising the critical supplier_gstin_invalid flag and routing to human review.",
+  "category": "invalid_gstin_checksum",
+  "raw_input": {
+    "document_type": "application/pdf",
+    "ocr_text": "TAX INVOICE\nKalyani Industrial Components Ltd\nPlot 88, MIDC Bhosari, Pune, Maharashtra 411026\nGSTIN: 27AABCS4129B1ZU\nState: Maharashtra (Code: 27)\n\nBilled To:\nMetro Retail Solutions LLP\nShop 12, Phoenix Marketcity, Kurla West, Mumbai, Maharashtra 400070\nGSTIN: 27AACCG1122C1ZD\nState: Maharashtra (Code: 27)\n\nInvoice No: KIC-2026-5510\nInvoice Date: 16/10/2026\nPlace of Supply: 27-Maharashtra\n\nSr  Description                    HSN     Qty  Rate      Taxable    CGST(9%)  SGST(9%)  Total\n1   Precision Stainless Steel Pins 7318    50   160.00    8,000.00   720.00    720.00    9,440.00\n\nSubtotal: ₹8,000.00\nCGST (9.00%): ₹720.00\nSGST (9.00%): ₹720.00\nIGST (0.00%): ₹0.00\nRound Off: ₹0.00\nGrand Total: ₹9,440.00\nAmount in words: Nine Thousand Four Hundred Forty Rupees Only"
+  },
+  "raw_extracted": {
+    "supplier_name": { "value": "Kalyani Industrial Components Ltd", "confidence": 0.98 },
+    "supplier_gstin": { "value": "27AABCS4129B1ZU", "confidence": 0.99 },
+    "supplier_address": { "value": "Plot 88, MIDC Bhosari, Pune, Maharashtra 411026", "confidence": 0.95 },
+    "buyer_name": { "value": "Metro Retail Solutions LLP", "confidence": 0.97 },
+    "buyer_gstin": { "value": "27AACCG1122C1ZD", "confidence": 0.99 },
+    "invoice_no": { "value": "KIC-2026-5510", "confidence": 0.99 },
+    "invoice_date": { "value": "16/10/2026", "confidence": 0.98 },
+    "place_of_supply": { "value": "27", "confidence": 0.97 },
+    "is_tax_invoice": { "value": true, "confidence": 0.99 },
+    "is_bill_of_supply": { "value": false, "confidence": 0.99 },
+    "is_credit_note": { "value": false, "confidence": 0.99 },
+    "taxable_value": { "value": 8000.00, "confidence": 0.99 },
+    "cgst": { "value": 720.00, "confidence": 0.99 },
+    "sgst": { "value": 720.00, "confidence": 0.99 },
+    "igst": { "value": 0.00, "confidence": 0.99 },
+    "cess": { "value": 0.00, "confidence": 0.99 },
+    "round_off": { "value": 0.00, "confidence": 0.99 },
+    "total": { "value": 9440.00, "confidence": 0.99 },
+    "line_items": [
+      {
+        "item_description": { "value": "Precision Stainless Steel Pins", "confidence": 0.98 },
+        "hsn_code": { "value": "7318", "confidence": 0.96 },
+        "quantity": { "value": 50, "confidence": 0.99 },
+        "unit_price": { "value": 160.00, "confidence": 0.98 },
+        "taxable_value": { "value": 8000.00, "confidence": 0.99 },
+        "gst_rate": { "value": 18, "confidence": 0.99 },
+        "cgst_amount": { "value": 720.00, "confidence": 0.99 },
+        "sgst_amount": { "value": 720.00, "confidence": 0.99 },
+        "igst_amount": { "value": 0.00, "confidence": 0.99 },
+        "cess_amount": { "value": 0.00, "confidence": 0.99 },
+        "total_amount": { "value": 9440.00, "confidence": 0.99 }
+      }
+    ]
+  },
+  "ground_truth": {
+    "supplier_name": "Kalyani Industrial Components Ltd",
+    "supplier_gstin": "27AABCS4129B1ZU",
+    "supplier_address": "Plot 88, MIDC Bhosari, Pune, Maharashtra 411026",
+    "buyer_name": "Metro Retail Solutions LLP",
+    "buyer_gstin": "27AACCG1122C1ZD",
+    "invoice_no": "KIC-2026-5510",
+    "invoice_date": "2026-10-16",
+    "place_of_supply": "27",
+    "is_tax_invoice": true,
+    "is_bill_of_supply": false,
+    "is_credit_note": false,
+    "taxable_value": 8000.00,
+    "cgst": 720.00,
+    "sgst": 720.00,
+    "igst": 0.00,
+    "cess": 0.00,
+    "round_off": 0.00,
+    "total": 9440.00,
+    "line_items": [
+      {
+        "line_number": 1,
+        "item_description": "Precision Stainless Steel Pins",
+        "hsn_code": "7318",
+        "quantity": 50,
+        "unit_price": 160.00,
+        "taxable_value": 8000.00,
+        "gst_rate": 18,
+        "cgst_amount": 720.00,
+        "sgst_amount": 720.00,
+        "igst_amount": 0.00,
+        "cess_amount": 0.00,
+        "total_amount": 9440.00
+      }
+    ],
+    "expected_flags": ["supplier_gstin_invalid"],
+    "expected_status": "needs_review",
+    "expected_confidence_min": 0.70,
+    "routing_reason": "Supplier GSTIN checksum validation failed due to swapped digits; invoice flagged for review"
+  }
+}

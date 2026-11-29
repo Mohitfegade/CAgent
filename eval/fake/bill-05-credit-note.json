@@ -1,0 +1,85 @@
+{
+  "id": "bill-05-credit-note",
+  "title": "Credit Note for Sales Return (Section 34 CGST)",
+  "description": "Credit Note issued for return of defective goods against original Tax Invoice INV-2026-0842. Identified as a credit note and routed to 'needs_review' to ensure reconciliation against the original purchase invoice.",
+  "category": "credit_note",
+  "raw_input": {
+    "document_type": "application/pdf",
+    "ocr_text": "CREDIT NOTE\n(Issued under Section 34 of CGST Act, 2017)\n\nApex Technologies Private Limited\nPlot 42, Hinjewadi Phase 1, Pune, Maharashtra 411057\nGSTIN: 27AABCS1429B1ZU\nState: Maharashtra (Code: 27)\n\nIssued To:\nMetro Retail Solutions LLP\nShop 12, Phoenix Marketcity, Kurla West, Mumbai, Maharashtra 400070\nGSTIN: 27AACCG1122C1ZD\nState: Maharashtra (Code: 27)\n\nCredit Note No: CRN-2026-0012\nCredit Note Date: 25/10/2026\nOriginal Invoice Ref: INV-2026-0842 dated 15/10/2026\nPlace of Supply: 27-Maharashtra\nReason for Issuance: Return of Defective Server RAM Module\n\nSr  Item Description                        HSN/SAC  Qty  Rate      Taxable (₹)  CGST(9%)  SGST(9%)  Total (₹)\n1   Return: Defective Server Memory 32GB    847330   1    2,000.00  2,000.00     180.00    180.00    2,360.00\n\nTaxable Amount: ₹2,000.00\nCGST (9.00%): ₹180.00\nSGST (9.00%): ₹180.00\nTotal Credit Adjusted: ₹2,360.00\nAmount in words: Two Thousand Three Hundred Sixty Rupees Only"
+  },
+  "raw_extracted": {
+    "supplier_name": { "value": "Apex Technologies Private Limited", "confidence": 0.98 },
+    "supplier_gstin": { "value": "27AABCS1429B1ZU", "confidence": 0.99 },
+    "supplier_address": { "value": "Plot 42, Hinjewadi Phase 1, Pune, Maharashtra 411057", "confidence": 0.95 },
+    "buyer_name": { "value": "Metro Retail Solutions LLP", "confidence": 0.97 },
+    "buyer_gstin": { "value": "27AACCG1122C1ZD", "confidence": 0.99 },
+    "invoice_no": { "value": "CRN-2026-0012", "confidence": 0.98 },
+    "invoice_date": { "value": "25/10/2026", "confidence": 0.97 },
+    "place_of_supply": { "value": "27", "confidence": 0.96 },
+    "is_tax_invoice": { "value": false, "confidence": 0.99 },
+    "is_bill_of_supply": { "value": false, "confidence": 0.99 },
+    "is_credit_note": { "value": true, "confidence": 0.99 },
+    "taxable_value": { "value": 2000.00, "confidence": 0.99 },
+    "cgst": { "value": 180.00, "confidence": 0.99 },
+    "sgst": { "value": 180.00, "confidence": 0.99 },
+    "igst": { "value": 0.00, "confidence": 0.99 },
+    "cess": { "value": 0.00, "confidence": 0.99 },
+    "round_off": { "value": 0.00, "confidence": 0.99 },
+    "total": { "value": 2360.00, "confidence": 0.99 },
+    "line_items": [
+      {
+        "item_description": { "value": "Return: Defective Server Memory 32GB", "confidence": 0.97 },
+        "hsn_code": { "value": "847330", "confidence": 0.95 },
+        "quantity": { "value": 1, "confidence": 0.98 },
+        "unit_price": { "value": 2000.00, "confidence": 0.98 },
+        "taxable_value": { "value": 2000.00, "confidence": 0.99 },
+        "gst_rate": { "value": 18, "confidence": 0.99 },
+        "cgst_amount": { "value": 180.00, "confidence": 0.99 },
+        "sgst_amount": { "value": 180.00, "confidence": 0.99 },
+        "igst_amount": { "value": 0.00, "confidence": 0.99 },
+        "cess_amount": { "value": 0.00, "confidence": 0.99 },
+        "total_amount": { "value": 2360.00, "confidence": 0.99 }
+      }
+    ]
+  },
+  "ground_truth": {
+    "supplier_name": "Apex Technologies Private Limited",
+    "supplier_gstin": "27AABCS1429B1ZU",
+    "supplier_address": "Plot 42, Hinjewadi Phase 1, Pune, Maharashtra 411057",
+    "buyer_name": "Metro Retail Solutions LLP",
+    "buyer_gstin": "27AACCG1122C1ZD",
+    "invoice_no": "CRN-2026-0012",
+    "invoice_date": "2026-10-25",
+    "place_of_supply": "27",
+    "is_tax_invoice": false,
+    "is_bill_of_supply": false,
+    "is_credit_note": true,
+    "taxable_value": 2000.00,
+    "cgst": 180.00,
+    "sgst": 180.00,
+    "igst": 0.00,
+    "cess": 0.00,
+    "round_off": 0.00,
+    "total": 2360.00,
+    "line_items": [
+      {
+        "line_number": 1,
+        "item_description": "Return: Defective Server Memory 32GB",
+        "hsn_code": "847330",
+        "quantity": 1,
+        "unit_price": 2000.00,
+        "taxable_value": 2000.00,
+        "gst_rate": 18,
+        "cgst_amount": 180.00,
+        "sgst_amount": 180.00,
+        "igst_amount": 0.00,
+        "cess_amount": 0.00,
+        "total_amount": 2360.00
+      }
+    ],
+    "expected_flags": ["not_a_tax_invoice"],
+    "expected_status": "needs_review",
+    "expected_confidence_min": 0.95,
+    "routing_reason": "Credit Note document type routes to needs_review for accountant ledger adjustment against original invoice"
+  }
+}

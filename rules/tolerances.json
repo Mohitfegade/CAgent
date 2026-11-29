@@ -1,0 +1,28 @@
+[
+  {
+    "key": "amount_tolerance",
+    "value": 1.0,
+    "effective_from": "2017-07-01",
+    "effective_to": null,
+    "source_ref": "RULE-14: CBIC Circular No. 64/38/2018-GST & Section 170 CGST Act",
+    "citation": "Section 170 CGST Act (Rounding off of tax) & Circular 64/38/2018-GST",
+    "description": "Statutory rupee tolerance for rounding differences between inward books and GSTR-2B reporting (+/- Rs 1.00).",
+    "verified_by_ca": false,
+    "status": "UNVERIFIED"
+  },
+  {
+    "key": "invoice_number_tolerances",
+    "value": {
+      "ignore_special_chars": true,
+      "ignore_leading_zeros": true,
+      "max_edit_distance": 2
+    },
+    "effective_from": "2017-07-01",
+    "effective_to": null,
+    "source_ref": "RULE-14: CBIC Circular No. 64/38/2018-GST Paragraph 5",
+    "citation": "Circular 64/38/2018-GST Para 5 (Minor invoice number typographical variation)",
+    "description": "Multi-pass matching parameters ignoring punctuation separators, leading zeros, and allowing up to Levenshtein distance 2.",
+    "verified_by_ca": false,
+    "status": "UNVERIFIED"
+  }
+]

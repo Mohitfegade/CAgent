@@ -1,0 +1,62 @@
+{
+  "id": "bill-12-torn-illegible",
+  "title": "Severely Torn & Illegible Purchase Slip",
+  "description": "Severely degraded, torn, or water-damaged paper invoice where critical statutory metadata (invoice number, date, supplier GSTIN) is unreadable. Triggers 'illegible', 'low_confidence', and missing-field critical flags, routing to 'needs_review'.",
+  "category": "degraded_torn",
+  "raw_input": {
+    "document_type": "image/jpeg",
+    "ocr_text": "--- [TOP TORN OFF / UNREADABLE] ---\n...rading Co...\n...Shop No [WATER DAMAGE]...\nGSTIN: 27AAB...[ILLEGIBLE]...\n\nBill No: [TORN CORNER]\nDate: .../10/... [SMUDGED]\n\nItem Description           Amount\nHardware supplies...      [BLOT]\n\nTOTAL: ₹ [UNREADABLE]\n--- [BOTTOM TORN OFF] ---"
+  },
+  "raw_extracted": {
+    "supplier_name": { "value": "rading Co", "confidence": 0.32, "evidence_text": "...rading Co..." },
+    "supplier_gstin": { "value": null, "confidence": 0.15 },
+    "supplier_address": { "value": null, "confidence": 0.10 },
+    "buyer_name": { "value": null, "confidence": 0.10 },
+    "buyer_gstin": { "value": null, "confidence": 0.10 },
+    "invoice_no": { "value": null, "confidence": 0.10 },
+    "invoice_date": { "value": null, "confidence": 0.10 },
+    "place_of_supply": { "value": null, "confidence": 0.10 },
+    "is_tax_invoice": { "value": false, "confidence": 0.40 },
+    "is_bill_of_supply": { "value": false, "confidence": 0.30 },
+    "is_credit_note": { "value": false, "confidence": 0.30 },
+    "taxable_value": { "value": null, "confidence": 0.10 },
+    "cgst": { "value": null, "confidence": 0.10 },
+    "sgst": { "value": null, "confidence": 0.10 },
+    "igst": { "value": null, "confidence": 0.10 },
+    "cess": { "value": null, "confidence": 0.10 },
+    "round_off": { "value": null, "confidence": 0.10 },
+    "total": { "value": null, "confidence": 0.10 },
+    "line_items": []
+  },
+  "ground_truth": {
+    "supplier_name": null,
+    "supplier_gstin": null,
+    "supplier_address": null,
+    "buyer_name": null,
+    "buyer_gstin": null,
+    "invoice_no": null,
+    "invoice_date": null,
+    "place_of_supply": null,
+    "is_tax_invoice": false,
+    "is_bill_of_supply": false,
+    "is_credit_note": false,
+    "taxable_value": null,
+    "cgst": null,
+    "sgst": null,
+    "igst": null,
+    "cess": null,
+    "round_off": null,
+    "total": null,
+    "line_items": [],
+    "expected_flags": [
+      "illegible",
+      "low_confidence",
+      "supplier_gstin_missing",
+      "invoice_no_missing",
+      "date_missing"
+    ],
+    "expected_status": "needs_review",
+    "expected_confidence_min": 0.10,
+    "routing_reason": "Severe physical degradation prevents reliable extraction; critical missing flags and low confidence force human review"
+  }
+}

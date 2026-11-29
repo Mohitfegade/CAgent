@@ -1,0 +1,4170 @@
+{
+  "generated_at": "2026-11-12T05:23:05.192Z",
+  "return_period": "042026",
+  "recipient_gstin": "27AAPFU0939F1ZV",
+  "total_gstr2b_invoices": 450,
+  "total_gstr2b_credit_notes": 50,
+  "total_gstr2b_records": 500,
+  "categories": {
+    "exact_match": 350,
+    "format_variant": 40,
+    "char_swap_o0": 25,
+    "rounding_diff": 20,
+    "missing_in_2b": 25,
+    "missing_in_books": 25,
+    "duplicate_in_books": 15,
+    "credit_notes": 50
+  },
+  "items": [
+    {
+      "invoice_no": "INV-2026-1001",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1000,
+      "tax": 180
+    },
+    {
+      "invoice_no": "INV-2026-1002",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1500,
+      "tax": 270
+    },
+    {
+      "invoice_no": "INV-2026-1003",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2000,
+      "tax": 360
+    },
+    {
+      "invoice_no": "INV-2026-1004",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2500,
+      "tax": 450
+    },
+    {
+      "invoice_no": "INV-2026-1005",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3000,
+      "tax": 540
+    },
+    {
+      "invoice_no": "INV-2026-1006",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3500,
+      "tax": 630
+    },
+    {
+      "invoice_no": "INV-2026-1007",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4000,
+      "tax": 720
+    },
+    {
+      "invoice_no": "INV-2026-1008",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4500,
+      "tax": 810
+    },
+    {
+      "invoice_no": "INV-2026-1009",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5000,
+      "tax": 900
+    },
+    {
+      "invoice_no": "INV-2026-1010",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5500,
+      "tax": 990
+    },
+    {
+      "invoice_no": "INV-2026-1011",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6000,
+      "tax": 1080
+    },
+    {
+      "invoice_no": "INV-2026-1012",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6500,
+      "tax": 1170
+    },
+    {
+      "invoice_no": "INV-2026-1013",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7000,
+      "tax": 1260
+    },
+    {
+      "invoice_no": "INV-2026-1014",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7500,
+      "tax": 1350
+    },
+    {
+      "invoice_no": "INV-2026-1015",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8000,
+      "tax": 1440
+    },
+    {
+      "invoice_no": "INV-2026-1016",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8500,
+      "tax": 1530
+    },
+    {
+      "invoice_no": "INV-2026-1017",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9000,
+      "tax": 1620
+    },
+    {
+      "invoice_no": "INV-2026-1018",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9500,
+      "tax": 1710
+    },
+    {
+      "invoice_no": "INV-2026-1019",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10000,
+      "tax": 1800
+    },
+    {
+      "invoice_no": "INV-2026-1020",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10500,
+      "tax": 1890
+    },
+    {
+      "invoice_no": "INV-2026-1021",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1000,
+      "tax": 180
+    },
+    {
+      "invoice_no": "INV-2026-1022",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1500,
+      "tax": 270
+    },
+    {
+      "invoice_no": "INV-2026-1023",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2000,
+      "tax": 360
+    },
+    {
+      "invoice_no": "INV-2026-1024",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2500,
+      "tax": 450
+    },
+    {
+      "invoice_no": "INV-2026-1025",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3000,
+      "tax": 540
+    },
+    {
+      "invoice_no": "INV-2026-1026",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3500,
+      "tax": 630
+    },
+    {
+      "invoice_no": "INV-2026-1027",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4000,
+      "tax": 720
+    },
+    {
+      "invoice_no": "INV-2026-1028",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4500,
+      "tax": 810
+    },
+    {
+      "invoice_no": "INV-2026-1029",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5000,
+      "tax": 900
+    },
+    {
+      "invoice_no": "INV-2026-1030",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5500,
+      "tax": 990
+    },
+    {
+      "invoice_no": "INV-2026-1031",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6000,
+      "tax": 1080
+    },
+    {
+      "invoice_no": "INV-2026-1032",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6500,
+      "tax": 1170
+    },
+    {
+      "invoice_no": "INV-2026-1033",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7000,
+      "tax": 1260
+    },
+    {
+      "invoice_no": "INV-2026-1034",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7500,
+      "tax": 1350
+    },
+    {
+      "invoice_no": "INV-2026-1035",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8000,
+      "tax": 1440
+    },
+    {
+      "invoice_no": "INV-2026-1036",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8500,
+      "tax": 1530
+    },
+    {
+      "invoice_no": "INV-2026-1037",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9000,
+      "tax": 1620
+    },
+    {
+      "invoice_no": "INV-2026-1038",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9500,
+      "tax": 1710
+    },
+    {
+      "invoice_no": "INV-2026-1039",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10000,
+      "tax": 1800
+    },
+    {
+      "invoice_no": "INV-2026-1040",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10500,
+      "tax": 1890
+    },
+    {
+      "invoice_no": "INV-2026-1041",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1000,
+      "tax": 180
+    },
+    {
+      "invoice_no": "INV-2026-1042",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1500,
+      "tax": 270
+    },
+    {
+      "invoice_no": "INV-2026-1043",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2000,
+      "tax": 360
+    },
+    {
+      "invoice_no": "INV-2026-1044",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2500,
+      "tax": 450
+    },
+    {
+      "invoice_no": "INV-2026-1045",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3000,
+      "tax": 540
+    },
+    {
+      "invoice_no": "INV-2026-1046",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3500,
+      "tax": 630
+    },
+    {
+      "invoice_no": "INV-2026-1047",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4000,
+      "tax": 720
+    },
+    {
+      "invoice_no": "INV-2026-1048",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4500,
+      "tax": 810
+    },
+    {
+      "invoice_no": "INV-2026-1049",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5000,
+      "tax": 900
+    },
+    {
+      "invoice_no": "INV-2026-1050",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5500,
+      "tax": 990
+    },
+    {
+      "invoice_no": "INV-2026-1051",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6000,
+      "tax": 1080
+    },
+    {
+      "invoice_no": "INV-2026-1052",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6500,
+      "tax": 1170
+    },
+    {
+      "invoice_no": "INV-2026-1053",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7000,
+      "tax": 1260
+    },
+    {
+      "invoice_no": "INV-2026-1054",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7500,
+      "tax": 1350
+    },
+    {
+      "invoice_no": "INV-2026-1055",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8000,
+      "tax": 1440
+    },
+    {
+      "invoice_no": "INV-2026-1056",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8500,
+      "tax": 1530
+    },
+    {
+      "invoice_no": "INV-2026-1057",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9000,
+      "tax": 1620
+    },
+    {
+      "invoice_no": "INV-2026-1058",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9500,
+      "tax": 1710
+    },
+    {
+      "invoice_no": "INV-2026-1059",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10000,
+      "tax": 1800
+    },
+    {
+      "invoice_no": "INV-2026-1060",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10500,
+      "tax": 1890
+    },
+    {
+      "invoice_no": "INV-2026-1061",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1000,
+      "tax": 180
+    },
+    {
+      "invoice_no": "INV-2026-1062",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1500,
+      "tax": 270
+    },
+    {
+      "invoice_no": "INV-2026-1063",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2000,
+      "tax": 360
+    },
+    {
+      "invoice_no": "INV-2026-1064",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2500,
+      "tax": 450
+    },
+    {
+      "invoice_no": "INV-2026-1065",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3000,
+      "tax": 540
+    },
+    {
+      "invoice_no": "INV-2026-1066",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3500,
+      "tax": 630
+    },
+    {
+      "invoice_no": "INV-2026-1067",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4000,
+      "tax": 720
+    },
+    {
+      "invoice_no": "INV-2026-1068",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4500,
+      "tax": 810
+    },
+    {
+      "invoice_no": "INV-2026-1069",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5000,
+      "tax": 900
+    },
+    {
+      "invoice_no": "INV-2026-1070",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5500,
+      "tax": 990
+    },
+    {
+      "invoice_no": "INV-2026-1071",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6000,
+      "tax": 1080
+    },
+    {
+      "invoice_no": "INV-2026-1072",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6500,
+      "tax": 1170
+    },
+    {
+      "invoice_no": "INV-2026-1073",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7000,
+      "tax": 1260
+    },
+    {
+      "invoice_no": "INV-2026-1074",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7500,
+      "tax": 1350
+    },
+    {
+      "invoice_no": "INV-2026-1075",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8000,
+      "tax": 1440
+    },
+    {
+      "invoice_no": "INV-2026-1076",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8500,
+      "tax": 1530
+    },
+    {
+      "invoice_no": "INV-2026-1077",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9000,
+      "tax": 1620
+    },
+    {
+      "invoice_no": "INV-2026-1078",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9500,
+      "tax": 1710
+    },
+    {
+      "invoice_no": "INV-2026-1079",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10000,
+      "tax": 1800
+    },
+    {
+      "invoice_no": "INV-2026-1080",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10500,
+      "tax": 1890
+    },
+    {
+      "invoice_no": "INV-2026-1081",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1000,
+      "tax": 180
+    },
+    {
+      "invoice_no": "INV-2026-1082",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1500,
+      "tax": 270
+    },
+    {
+      "invoice_no": "INV-2026-1083",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2000,
+      "tax": 360
+    },
+    {
+      "invoice_no": "INV-2026-1084",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2500,
+      "tax": 450
+    },
+    {
+      "invoice_no": "INV-2026-1085",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3000,
+      "tax": 540
+    },
+    {
+      "invoice_no": "INV-2026-1086",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3500,
+      "tax": 630
+    },
+    {
+      "invoice_no": "INV-2026-1087",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4000,
+      "tax": 720
+    },
+    {
+      "invoice_no": "INV-2026-1088",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4500,
+      "tax": 810
+    },
+    {
+      "invoice_no": "INV-2026-1089",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5000,
+      "tax": 900
+    },
+    {
+      "invoice_no": "INV-2026-1090",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5500,
+      "tax": 990
+    },
+    {
+      "invoice_no": "INV-2026-1091",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6000,
+      "tax": 1080
+    },
+    {
+      "invoice_no": "INV-2026-1092",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6500,
+      "tax": 1170
+    },
+    {
+      "invoice_no": "INV-2026-1093",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7000,
+      "tax": 1260
+    },
+    {
+      "invoice_no": "INV-2026-1094",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7500,
+      "tax": 1350
+    },
+    {
+      "invoice_no": "INV-2026-1095",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8000,
+      "tax": 1440
+    },
+    {
+      "invoice_no": "INV-2026-1096",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8500,
+      "tax": 1530
+    },
+    {
+      "invoice_no": "INV-2026-1097",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9000,
+      "tax": 1620
+    },
+    {
+      "invoice_no": "INV-2026-1098",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9500,
+      "tax": 1710
+    },
+    {
+      "invoice_no": "INV-2026-1099",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10000,
+      "tax": 1800
+    },
+    {
+      "invoice_no": "INV-2026-1100",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10500,
+      "tax": 1890
+    },
+    {
+      "invoice_no": "INV-2026-1101",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1000,
+      "tax": 180
+    },
+    {
+      "invoice_no": "INV-2026-1102",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1500,
+      "tax": 270
+    },
+    {
+      "invoice_no": "INV-2026-1103",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2000,
+      "tax": 360
+    },
+    {
+      "invoice_no": "INV-2026-1104",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2500,
+      "tax": 450
+    },
+    {
+      "invoice_no": "INV-2026-1105",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3000,
+      "tax": 540
+    },
+    {
+      "invoice_no": "INV-2026-1106",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3500,
+      "tax": 630
+    },
+    {
+      "invoice_no": "INV-2026-1107",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4000,
+      "tax": 720
+    },
+    {
+      "invoice_no": "INV-2026-1108",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4500,
+      "tax": 810
+    },
+    {
+      "invoice_no": "INV-2026-1109",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5000,
+      "tax": 900
+    },
+    {
+      "invoice_no": "INV-2026-1110",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5500,
+      "tax": 990
+    },
+    {
+      "invoice_no": "INV-2026-1111",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6000,
+      "tax": 1080
+    },
+    {
+      "invoice_no": "INV-2026-1112",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6500,
+      "tax": 1170
+    },
+    {
+      "invoice_no": "INV-2026-1113",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7000,
+      "tax": 1260
+    },
+    {
+      "invoice_no": "INV-2026-1114",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7500,
+      "tax": 1350
+    },
+    {
+      "invoice_no": "INV-2026-1115",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8000,
+      "tax": 1440
+    },
+    {
+      "invoice_no": "INV-2026-1116",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8500,
+      "tax": 1530
+    },
+    {
+      "invoice_no": "INV-2026-1117",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9000,
+      "tax": 1620
+    },
+    {
+      "invoice_no": "INV-2026-1118",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9500,
+      "tax": 1710
+    },
+    {
+      "invoice_no": "INV-2026-1119",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10000,
+      "tax": 1800
+    },
+    {
+      "invoice_no": "INV-2026-1120",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10500,
+      "tax": 1890
+    },
+    {
+      "invoice_no": "INV-2026-1121",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1000,
+      "tax": 180
+    },
+    {
+      "invoice_no": "INV-2026-1122",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1500,
+      "tax": 270
+    },
+    {
+      "invoice_no": "INV-2026-1123",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2000,
+      "tax": 360
+    },
+    {
+      "invoice_no": "INV-2026-1124",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2500,
+      "tax": 450
+    },
+    {
+      "invoice_no": "INV-2026-1125",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3000,
+      "tax": 540
+    },
+    {
+      "invoice_no": "INV-2026-1126",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3500,
+      "tax": 630
+    },
+    {
+      "invoice_no": "INV-2026-1127",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4000,
+      "tax": 720
+    },
+    {
+      "invoice_no": "INV-2026-1128",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4500,
+      "tax": 810
+    },
+    {
+      "invoice_no": "INV-2026-1129",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5000,
+      "tax": 900
+    },
+    {
+      "invoice_no": "INV-2026-1130",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5500,
+      "tax": 990
+    },
+    {
+      "invoice_no": "INV-2026-1131",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6000,
+      "tax": 1080
+    },
+    {
+      "invoice_no": "INV-2026-1132",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6500,
+      "tax": 1170
+    },
+    {
+      "invoice_no": "INV-2026-1133",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7000,
+      "tax": 1260
+    },
+    {
+      "invoice_no": "INV-2026-1134",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7500,
+      "tax": 1350
+    },
+    {
+      "invoice_no": "INV-2026-1135",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8000,
+      "tax": 1440
+    },
+    {
+      "invoice_no": "INV-2026-1136",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8500,
+      "tax": 1530
+    },
+    {
+      "invoice_no": "INV-2026-1137",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9000,
+      "tax": 1620
+    },
+    {
+      "invoice_no": "INV-2026-1138",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9500,
+      "tax": 1710
+    },
+    {
+      "invoice_no": "INV-2026-1139",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10000,
+      "tax": 1800
+    },
+    {
+      "invoice_no": "INV-2026-1140",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10500,
+      "tax": 1890
+    },
+    {
+      "invoice_no": "INV-2026-1141",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1000,
+      "tax": 180
+    },
+    {
+      "invoice_no": "INV-2026-1142",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1500,
+      "tax": 270
+    },
+    {
+      "invoice_no": "INV-2026-1143",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2000,
+      "tax": 360
+    },
+    {
+      "invoice_no": "INV-2026-1144",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2500,
+      "tax": 450
+    },
+    {
+      "invoice_no": "INV-2026-1145",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3000,
+      "tax": 540
+    },
+    {
+      "invoice_no": "INV-2026-1146",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3500,
+      "tax": 630
+    },
+    {
+      "invoice_no": "INV-2026-1147",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4000,
+      "tax": 720
+    },
+    {
+      "invoice_no": "INV-2026-1148",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4500,
+      "tax": 810
+    },
+    {
+      "invoice_no": "INV-2026-1149",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5000,
+      "tax": 900
+    },
+    {
+      "invoice_no": "INV-2026-1150",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5500,
+      "tax": 990
+    },
+    {
+      "invoice_no": "INV-2026-1151",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6000,
+      "tax": 1080
+    },
+    {
+      "invoice_no": "INV-2026-1152",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6500,
+      "tax": 1170
+    },
+    {
+      "invoice_no": "INV-2026-1153",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7000,
+      "tax": 1260
+    },
+    {
+      "invoice_no": "INV-2026-1154",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7500,
+      "tax": 1350
+    },
+    {
+      "invoice_no": "INV-2026-1155",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8000,
+      "tax": 1440
+    },
+    {
+      "invoice_no": "INV-2026-1156",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8500,
+      "tax": 1530
+    },
+    {
+      "invoice_no": "INV-2026-1157",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9000,
+      "tax": 1620
+    },
+    {
+      "invoice_no": "INV-2026-1158",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9500,
+      "tax": 1710
+    },
+    {
+      "invoice_no": "INV-2026-1159",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10000,
+      "tax": 1800
+    },
+    {
+      "invoice_no": "INV-2026-1160",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10500,
+      "tax": 1890
+    },
+    {
+      "invoice_no": "INV-2026-1161",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1000,
+      "tax": 180
+    },
+    {
+      "invoice_no": "INV-2026-1162",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1500,
+      "tax": 270
+    },
+    {
+      "invoice_no": "INV-2026-1163",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2000,
+      "tax": 360
+    },
+    {
+      "invoice_no": "INV-2026-1164",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2500,
+      "tax": 450
+    },
+    {
+      "invoice_no": "INV-2026-1165",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3000,
+      "tax": 540
+    },
+    {
+      "invoice_no": "INV-2026-1166",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3500,
+      "tax": 630
+    },
+    {
+      "invoice_no": "INV-2026-1167",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4000,
+      "tax": 720
+    },
+    {
+      "invoice_no": "INV-2026-1168",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4500,
+      "tax": 810
+    },
+    {
+      "invoice_no": "INV-2026-1169",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5000,
+      "tax": 900
+    },
+    {
+      "invoice_no": "INV-2026-1170",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5500,
+      "tax": 990
+    },
+    {
+      "invoice_no": "INV-2026-1171",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6000,
+      "tax": 1080
+    },
+    {
+      "invoice_no": "INV-2026-1172",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6500,
+      "tax": 1170
+    },
+    {
+      "invoice_no": "INV-2026-1173",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7000,
+      "tax": 1260
+    },
+    {
+      "invoice_no": "INV-2026-1174",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7500,
+      "tax": 1350
+    },
+    {
+      "invoice_no": "INV-2026-1175",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8000,
+      "tax": 1440
+    },
+    {
+      "invoice_no": "INV-2026-1176",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8500,
+      "tax": 1530
+    },
+    {
+      "invoice_no": "INV-2026-1177",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9000,
+      "tax": 1620
+    },
+    {
+      "invoice_no": "INV-2026-1178",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9500,
+      "tax": 1710
+    },
+    {
+      "invoice_no": "INV-2026-1179",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10000,
+      "tax": 1800
+    },
+    {
+      "invoice_no": "INV-2026-1180",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10500,
+      "tax": 1890
+    },
+    {
+      "invoice_no": "INV-2026-1181",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1000,
+      "tax": 180
+    },
+    {
+      "invoice_no": "INV-2026-1182",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1500,
+      "tax": 270
+    },
+    {
+      "invoice_no": "INV-2026-1183",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2000,
+      "tax": 360
+    },
+    {
+      "invoice_no": "INV-2026-1184",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2500,
+      "tax": 450
+    },
+    {
+      "invoice_no": "INV-2026-1185",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3000,
+      "tax": 540
+    },
+    {
+      "invoice_no": "INV-2026-1186",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3500,
+      "tax": 630
+    },
+    {
+      "invoice_no": "INV-2026-1187",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4000,
+      "tax": 720
+    },
+    {
+      "invoice_no": "INV-2026-1188",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4500,
+      "tax": 810
+    },
+    {
+      "invoice_no": "INV-2026-1189",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5000,
+      "tax": 900
+    },
+    {
+      "invoice_no": "INV-2026-1190",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5500,
+      "tax": 990
+    },
+    {
+      "invoice_no": "INV-2026-1191",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6000,
+      "tax": 1080
+    },
+    {
+      "invoice_no": "INV-2026-1192",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6500,
+      "tax": 1170
+    },
+    {
+      "invoice_no": "INV-2026-1193",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7000,
+      "tax": 1260
+    },
+    {
+      "invoice_no": "INV-2026-1194",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7500,
+      "tax": 1350
+    },
+    {
+      "invoice_no": "INV-2026-1195",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8000,
+      "tax": 1440
+    },
+    {
+      "invoice_no": "INV-2026-1196",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8500,
+      "tax": 1530
+    },
+    {
+      "invoice_no": "INV-2026-1197",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9000,
+      "tax": 1620
+    },
+    {
+      "invoice_no": "INV-2026-1198",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9500,
+      "tax": 1710
+    },
+    {
+      "invoice_no": "INV-2026-1199",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10000,
+      "tax": 1800
+    },
+    {
+      "invoice_no": "INV-2026-1200",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10500,
+      "tax": 1890
+    },
+    {
+      "invoice_no": "INV-2026-1201",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1000,
+      "tax": 180
+    },
+    {
+      "invoice_no": "INV-2026-1202",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1500,
+      "tax": 270
+    },
+    {
+      "invoice_no": "INV-2026-1203",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2000,
+      "tax": 360
+    },
+    {
+      "invoice_no": "INV-2026-1204",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2500,
+      "tax": 450
+    },
+    {
+      "invoice_no": "INV-2026-1205",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3000,
+      "tax": 540
+    },
+    {
+      "invoice_no": "INV-2026-1206",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3500,
+      "tax": 630
+    },
+    {
+      "invoice_no": "INV-2026-1207",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4000,
+      "tax": 720
+    },
+    {
+      "invoice_no": "INV-2026-1208",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4500,
+      "tax": 810
+    },
+    {
+      "invoice_no": "INV-2026-1209",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5000,
+      "tax": 900
+    },
+    {
+      "invoice_no": "INV-2026-1210",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5500,
+      "tax": 990
+    },
+    {
+      "invoice_no": "INV-2026-1211",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6000,
+      "tax": 1080
+    },
+    {
+      "invoice_no": "INV-2026-1212",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6500,
+      "tax": 1170
+    },
+    {
+      "invoice_no": "INV-2026-1213",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7000,
+      "tax": 1260
+    },
+    {
+      "invoice_no": "INV-2026-1214",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7500,
+      "tax": 1350
+    },
+    {
+      "invoice_no": "INV-2026-1215",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8000,
+      "tax": 1440
+    },
+    {
+      "invoice_no": "INV-2026-1216",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8500,
+      "tax": 1530
+    },
+    {
+      "invoice_no": "INV-2026-1217",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9000,
+      "tax": 1620
+    },
+    {
+      "invoice_no": "INV-2026-1218",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9500,
+      "tax": 1710
+    },
+    {
+      "invoice_no": "INV-2026-1219",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10000,
+      "tax": 1800
+    },
+    {
+      "invoice_no": "INV-2026-1220",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10500,
+      "tax": 1890
+    },
+    {
+      "invoice_no": "INV-2026-1221",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1000,
+      "tax": 180
+    },
+    {
+      "invoice_no": "INV-2026-1222",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1500,
+      "tax": 270
+    },
+    {
+      "invoice_no": "INV-2026-1223",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2000,
+      "tax": 360
+    },
+    {
+      "invoice_no": "INV-2026-1224",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2500,
+      "tax": 450
+    },
+    {
+      "invoice_no": "INV-2026-1225",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3000,
+      "tax": 540
+    },
+    {
+      "invoice_no": "INV-2026-1226",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3500,
+      "tax": 630
+    },
+    {
+      "invoice_no": "INV-2026-1227",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4000,
+      "tax": 720
+    },
+    {
+      "invoice_no": "INV-2026-1228",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4500,
+      "tax": 810
+    },
+    {
+      "invoice_no": "INV-2026-1229",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5000,
+      "tax": 900
+    },
+    {
+      "invoice_no": "INV-2026-1230",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5500,
+      "tax": 990
+    },
+    {
+      "invoice_no": "INV-2026-1231",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6000,
+      "tax": 1080
+    },
+    {
+      "invoice_no": "INV-2026-1232",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6500,
+      "tax": 1170
+    },
+    {
+      "invoice_no": "INV-2026-1233",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7000,
+      "tax": 1260
+    },
+    {
+      "invoice_no": "INV-2026-1234",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7500,
+      "tax": 1350
+    },
+    {
+      "invoice_no": "INV-2026-1235",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8000,
+      "tax": 1440
+    },
+    {
+      "invoice_no": "INV-2026-1236",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8500,
+      "tax": 1530
+    },
+    {
+      "invoice_no": "INV-2026-1237",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9000,
+      "tax": 1620
+    },
+    {
+      "invoice_no": "INV-2026-1238",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9500,
+      "tax": 1710
+    },
+    {
+      "invoice_no": "INV-2026-1239",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10000,
+      "tax": 1800
+    },
+    {
+      "invoice_no": "INV-2026-1240",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10500,
+      "tax": 1890
+    },
+    {
+      "invoice_no": "INV-2026-1241",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1000,
+      "tax": 180
+    },
+    {
+      "invoice_no": "INV-2026-1242",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1500,
+      "tax": 270
+    },
+    {
+      "invoice_no": "INV-2026-1243",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2000,
+      "tax": 360
+    },
+    {
+      "invoice_no": "INV-2026-1244",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2500,
+      "tax": 450
+    },
+    {
+      "invoice_no": "INV-2026-1245",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3000,
+      "tax": 540
+    },
+    {
+      "invoice_no": "INV-2026-1246",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3500,
+      "tax": 630
+    },
+    {
+      "invoice_no": "INV-2026-1247",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4000,
+      "tax": 720
+    },
+    {
+      "invoice_no": "INV-2026-1248",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4500,
+      "tax": 810
+    },
+    {
+      "invoice_no": "INV-2026-1249",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5000,
+      "tax": 900
+    },
+    {
+      "invoice_no": "INV-2026-1250",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5500,
+      "tax": 990
+    },
+    {
+      "invoice_no": "INV-2026-1251",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6000,
+      "tax": 1080
+    },
+    {
+      "invoice_no": "INV-2026-1252",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6500,
+      "tax": 1170
+    },
+    {
+      "invoice_no": "INV-2026-1253",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7000,
+      "tax": 1260
+    },
+    {
+      "invoice_no": "INV-2026-1254",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7500,
+      "tax": 1350
+    },
+    {
+      "invoice_no": "INV-2026-1255",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8000,
+      "tax": 1440
+    },
+    {
+      "invoice_no": "INV-2026-1256",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8500,
+      "tax": 1530
+    },
+    {
+      "invoice_no": "INV-2026-1257",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9000,
+      "tax": 1620
+    },
+    {
+      "invoice_no": "INV-2026-1258",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9500,
+      "tax": 1710
+    },
+    {
+      "invoice_no": "INV-2026-1259",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10000,
+      "tax": 1800
+    },
+    {
+      "invoice_no": "INV-2026-1260",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10500,
+      "tax": 1890
+    },
+    {
+      "invoice_no": "INV-2026-1261",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1000,
+      "tax": 180
+    },
+    {
+      "invoice_no": "INV-2026-1262",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1500,
+      "tax": 270
+    },
+    {
+      "invoice_no": "INV-2026-1263",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2000,
+      "tax": 360
+    },
+    {
+      "invoice_no": "INV-2026-1264",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2500,
+      "tax": 450
+    },
+    {
+      "invoice_no": "INV-2026-1265",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3000,
+      "tax": 540
+    },
+    {
+      "invoice_no": "INV-2026-1266",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3500,
+      "tax": 630
+    },
+    {
+      "invoice_no": "INV-2026-1267",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4000,
+      "tax": 720
+    },
+    {
+      "invoice_no": "INV-2026-1268",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4500,
+      "tax": 810
+    },
+    {
+      "invoice_no": "INV-2026-1269",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5000,
+      "tax": 900
+    },
+    {
+      "invoice_no": "INV-2026-1270",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5500,
+      "tax": 990
+    },
+    {
+      "invoice_no": "INV-2026-1271",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6000,
+      "tax": 1080
+    },
+    {
+      "invoice_no": "INV-2026-1272",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6500,
+      "tax": 1170
+    },
+    {
+      "invoice_no": "INV-2026-1273",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7000,
+      "tax": 1260
+    },
+    {
+      "invoice_no": "INV-2026-1274",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7500,
+      "tax": 1350
+    },
+    {
+      "invoice_no": "INV-2026-1275",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8000,
+      "tax": 1440
+    },
+    {
+      "invoice_no": "INV-2026-1276",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8500,
+      "tax": 1530
+    },
+    {
+      "invoice_no": "INV-2026-1277",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9000,
+      "tax": 1620
+    },
+    {
+      "invoice_no": "INV-2026-1278",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9500,
+      "tax": 1710
+    },
+    {
+      "invoice_no": "INV-2026-1279",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10000,
+      "tax": 1800
+    },
+    {
+      "invoice_no": "INV-2026-1280",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10500,
+      "tax": 1890
+    },
+    {
+      "invoice_no": "INV-2026-1281",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1000,
+      "tax": 180
+    },
+    {
+      "invoice_no": "INV-2026-1282",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1500,
+      "tax": 270
+    },
+    {
+      "invoice_no": "INV-2026-1283",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2000,
+      "tax": 360
+    },
+    {
+      "invoice_no": "INV-2026-1284",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2500,
+      "tax": 450
+    },
+    {
+      "invoice_no": "INV-2026-1285",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3000,
+      "tax": 540
+    },
+    {
+      "invoice_no": "INV-2026-1286",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3500,
+      "tax": 630
+    },
+    {
+      "invoice_no": "INV-2026-1287",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4000,
+      "tax": 720
+    },
+    {
+      "invoice_no": "INV-2026-1288",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4500,
+      "tax": 810
+    },
+    {
+      "invoice_no": "INV-2026-1289",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5000,
+      "tax": 900
+    },
+    {
+      "invoice_no": "INV-2026-1290",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5500,
+      "tax": 990
+    },
+    {
+      "invoice_no": "INV-2026-1291",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6000,
+      "tax": 1080
+    },
+    {
+      "invoice_no": "INV-2026-1292",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6500,
+      "tax": 1170
+    },
+    {
+      "invoice_no": "INV-2026-1293",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7000,
+      "tax": 1260
+    },
+    {
+      "invoice_no": "INV-2026-1294",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7500,
+      "tax": 1350
+    },
+    {
+      "invoice_no": "INV-2026-1295",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8000,
+      "tax": 1440
+    },
+    {
+      "invoice_no": "INV-2026-1296",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8500,
+      "tax": 1530
+    },
+    {
+      "invoice_no": "INV-2026-1297",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9000,
+      "tax": 1620
+    },
+    {
+      "invoice_no": "INV-2026-1298",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9500,
+      "tax": 1710
+    },
+    {
+      "invoice_no": "INV-2026-1299",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10000,
+      "tax": 1800
+    },
+    {
+      "invoice_no": "INV-2026-1300",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10500,
+      "tax": 1890
+    },
+    {
+      "invoice_no": "INV-2026-1301",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1000,
+      "tax": 180
+    },
+    {
+      "invoice_no": "INV-2026-1302",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1500,
+      "tax": 270
+    },
+    {
+      "invoice_no": "INV-2026-1303",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2000,
+      "tax": 360
+    },
+    {
+      "invoice_no": "INV-2026-1304",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2500,
+      "tax": 450
+    },
+    {
+      "invoice_no": "INV-2026-1305",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3000,
+      "tax": 540
+    },
+    {
+      "invoice_no": "INV-2026-1306",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3500,
+      "tax": 630
+    },
+    {
+      "invoice_no": "INV-2026-1307",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4000,
+      "tax": 720
+    },
+    {
+      "invoice_no": "INV-2026-1308",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4500,
+      "tax": 810
+    },
+    {
+      "invoice_no": "INV-2026-1309",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5000,
+      "tax": 900
+    },
+    {
+      "invoice_no": "INV-2026-1310",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5500,
+      "tax": 990
+    },
+    {
+      "invoice_no": "INV-2026-1311",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6000,
+      "tax": 1080
+    },
+    {
+      "invoice_no": "INV-2026-1312",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6500,
+      "tax": 1170
+    },
+    {
+      "invoice_no": "INV-2026-1313",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7000,
+      "tax": 1260
+    },
+    {
+      "invoice_no": "INV-2026-1314",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7500,
+      "tax": 1350
+    },
+    {
+      "invoice_no": "INV-2026-1315",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8000,
+      "tax": 1440
+    },
+    {
+      "invoice_no": "INV-2026-1316",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8500,
+      "tax": 1530
+    },
+    {
+      "invoice_no": "INV-2026-1317",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9000,
+      "tax": 1620
+    },
+    {
+      "invoice_no": "INV-2026-1318",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9500,
+      "tax": 1710
+    },
+    {
+      "invoice_no": "INV-2026-1319",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10000,
+      "tax": 1800
+    },
+    {
+      "invoice_no": "INV-2026-1320",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10500,
+      "tax": 1890
+    },
+    {
+      "invoice_no": "INV-2026-1321",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1000,
+      "tax": 180
+    },
+    {
+      "invoice_no": "INV-2026-1322",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1500,
+      "tax": 270
+    },
+    {
+      "invoice_no": "INV-2026-1323",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2000,
+      "tax": 360
+    },
+    {
+      "invoice_no": "INV-2026-1324",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2500,
+      "tax": 450
+    },
+    {
+      "invoice_no": "INV-2026-1325",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3000,
+      "tax": 540
+    },
+    {
+      "invoice_no": "INV-2026-1326",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3500,
+      "tax": 630
+    },
+    {
+      "invoice_no": "INV-2026-1327",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4000,
+      "tax": 720
+    },
+    {
+      "invoice_no": "INV-2026-1328",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4500,
+      "tax": 810
+    },
+    {
+      "invoice_no": "INV-2026-1329",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5000,
+      "tax": 900
+    },
+    {
+      "invoice_no": "INV-2026-1330",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5500,
+      "tax": 990
+    },
+    {
+      "invoice_no": "INV-2026-1331",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6000,
+      "tax": 1080
+    },
+    {
+      "invoice_no": "INV-2026-1332",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 6500,
+      "tax": 1170
+    },
+    {
+      "invoice_no": "INV-2026-1333",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7000,
+      "tax": 1260
+    },
+    {
+      "invoice_no": "INV-2026-1334",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 7500,
+      "tax": 1350
+    },
+    {
+      "invoice_no": "INV-2026-1335",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8000,
+      "tax": 1440
+    },
+    {
+      "invoice_no": "INV-2026-1336",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 8500,
+      "tax": 1530
+    },
+    {
+      "invoice_no": "INV-2026-1337",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9000,
+      "tax": 1620
+    },
+    {
+      "invoice_no": "INV-2026-1338",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 9500,
+      "tax": 1710
+    },
+    {
+      "invoice_no": "INV-2026-1339",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10000,
+      "tax": 1800
+    },
+    {
+      "invoice_no": "INV-2026-1340",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 10500,
+      "tax": 1890
+    },
+    {
+      "invoice_no": "INV-2026-1341",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1000,
+      "tax": 180
+    },
+    {
+      "invoice_no": "INV-2026-1342",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 1500,
+      "tax": 270
+    },
+    {
+      "invoice_no": "INV-2026-1343",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2000,
+      "tax": 360
+    },
+    {
+      "invoice_no": "INV-2026-1344",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 2500,
+      "tax": 450
+    },
+    {
+      "invoice_no": "INV-2026-1345",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3000,
+      "tax": 540
+    },
+    {
+      "invoice_no": "INV-2026-1346",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 3500,
+      "tax": 630
+    },
+    {
+      "invoice_no": "INV-2026-1347",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4000,
+      "tax": 720
+    },
+    {
+      "invoice_no": "INV-2026-1348",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 4500,
+      "tax": 810
+    },
+    {
+      "invoice_no": "INV-2026-1349",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5000,
+      "tax": 900
+    },
+    {
+      "invoice_no": "INV-2026-1350",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "none",
+      "expected_pass": "P1_EXACT",
+      "taxable": 5500,
+      "tax": 990
+    },
+    {
+      "gstr2b_no": "25-26/001",
+      "books_no": "2526/001",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/002",
+      "books_no": "2526/002",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/003",
+      "books_no": "2526/003",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/004",
+      "books_no": "2526/004",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/005",
+      "books_no": "2526/005",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/006",
+      "books_no": "2526/006",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/007",
+      "books_no": "2526/007",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/008",
+      "books_no": "2526/008",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/009",
+      "books_no": "2526/009",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/010",
+      "books_no": "2526/010",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/011",
+      "books_no": "2526/011",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/012",
+      "books_no": "2526/012",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/013",
+      "books_no": "2526/013",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/014",
+      "books_no": "2526/014",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/015",
+      "books_no": "2526/015",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/016",
+      "books_no": "2526/016",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/017",
+      "books_no": "2526/017",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/018",
+      "books_no": "2526/018",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/019",
+      "books_no": "2526/019",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/020",
+      "books_no": "2526/020",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/021",
+      "books_no": "2526/021",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/022",
+      "books_no": "2526/022",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/023",
+      "books_no": "2526/023",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/024",
+      "books_no": "2526/024",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/025",
+      "books_no": "2526/025",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/026",
+      "books_no": "2526/026",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/027",
+      "books_no": "2526/027",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/028",
+      "books_no": "2526/028",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/029",
+      "books_no": "2526/029",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/030",
+      "books_no": "2526/030",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/031",
+      "books_no": "2526/031",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/032",
+      "books_no": "2526/032",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/033",
+      "books_no": "2526/033",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/034",
+      "books_no": "2526/034",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/035",
+      "books_no": "2526/035",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/036",
+      "books_no": "2526/036",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/037",
+      "books_no": "2526/037",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/038",
+      "books_no": "2526/038",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/039",
+      "books_no": "2526/039",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "25-26/040",
+      "books_no": "2526/040",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "format_variant",
+      "expected_pass": "P1_NORMALIZED"
+    },
+    {
+      "gstr2b_no": "INV0800",
+      "books_no": "INVO800",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0801",
+      "books_no": "INVO801",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0802",
+      "books_no": "INVO802",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0803",
+      "books_no": "INVO803",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0804",
+      "books_no": "INVO804",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0805",
+      "books_no": "INVO805",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0806",
+      "books_no": "INVO806",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0807",
+      "books_no": "INVO807",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0808",
+      "books_no": "INVO808",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0809",
+      "books_no": "INVO809",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0810",
+      "books_no": "INVO810",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0811",
+      "books_no": "INVO811",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0812",
+      "books_no": "INVO812",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0813",
+      "books_no": "INVO813",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0814",
+      "books_no": "INVO814",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0815",
+      "books_no": "INVO815",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0816",
+      "books_no": "INVO816",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0817",
+      "books_no": "INVO817",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0818",
+      "books_no": "INVO818",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0819",
+      "books_no": "INVO819",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0820",
+      "books_no": "INVO820",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0821",
+      "books_no": "INVO821",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0822",
+      "books_no": "INVO822",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0823",
+      "books_no": "INVO823",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "gstr2b_no": "INV0824",
+      "books_no": "INVO824",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "char_swap_o0",
+      "expected_pass": "P4_FUZZY"
+    },
+    {
+      "invoice_no": "INV-RND-100",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "rounding_diff",
+      "diff_amount": 0.75,
+      "expected_pass": "P2_TOLERANCE"
+    },
+    {
+      "invoice_no": "INV-RND-101",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "rounding_diff",
+      "diff_amount": 1.5,
+      "expected_pass": "MISMATCH_DIFF"
+    },
+    {
+      "invoice_no": "INV-RND-102",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "rounding_diff",
+      "diff_amount": 0.75,
+      "expected_pass": "P2_TOLERANCE"
+    },
+    {
+      "invoice_no": "INV-RND-103",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "rounding_diff",
+      "diff_amount": 1.5,
+      "expected_pass": "MISMATCH_DIFF"
+    },
+    {
+      "invoice_no": "INV-RND-104",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "rounding_diff",
+      "diff_amount": 0.75,
+      "expected_pass": "P2_TOLERANCE"
+    },
+    {
+      "invoice_no": "INV-RND-105",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "rounding_diff",
+      "diff_amount": 1.5,
+      "expected_pass": "MISMATCH_DIFF"
+    },
+    {
+      "invoice_no": "INV-RND-106",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "rounding_diff",
+      "diff_amount": 0.75,
+      "expected_pass": "P2_TOLERANCE"
+    },
+    {
+      "invoice_no": "INV-RND-107",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "rounding_diff",
+      "diff_amount": 1.5,
+      "expected_pass": "MISMATCH_DIFF"
+    },
+    {
+      "invoice_no": "INV-RND-108",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "rounding_diff",
+      "diff_amount": 0.75,
+      "expected_pass": "P2_TOLERANCE"
+    },
+    {
+      "invoice_no": "INV-RND-109",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "rounding_diff",
+      "diff_amount": 1.5,
+      "expected_pass": "MISMATCH_DIFF"
+    },
+    {
+      "invoice_no": "INV-RND-110",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "rounding_diff",
+      "diff_amount": 0.75,
+      "expected_pass": "P2_TOLERANCE"
+    },
+    {
+      "invoice_no": "INV-RND-111",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "rounding_diff",
+      "diff_amount": 1.5,
+      "expected_pass": "MISMATCH_DIFF"
+    },
+    {
+      "invoice_no": "INV-RND-112",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "rounding_diff",
+      "diff_amount": 0.75,
+      "expected_pass": "P2_TOLERANCE"
+    },
+    {
+      "invoice_no": "INV-RND-113",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "rounding_diff",
+      "diff_amount": 1.5,
+      "expected_pass": "MISMATCH_DIFF"
+    },
+    {
+      "invoice_no": "INV-RND-114",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "rounding_diff",
+      "diff_amount": 0.75,
+      "expected_pass": "P2_TOLERANCE"
+    },
+    {
+      "invoice_no": "INV-RND-115",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "rounding_diff",
+      "diff_amount": 1.5,
+      "expected_pass": "MISMATCH_DIFF"
+    },
+    {
+      "invoice_no": "INV-RND-116",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "rounding_diff",
+      "diff_amount": 0.75,
+      "expected_pass": "P2_TOLERANCE"
+    },
+    {
+      "invoice_no": "INV-RND-117",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "rounding_diff",
+      "diff_amount": 1.5,
+      "expected_pass": "MISMATCH_DIFF"
+    },
+    {
+      "invoice_no": "INV-RND-118",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "rounding_diff",
+      "diff_amount": 0.75,
+      "expected_pass": "P2_TOLERANCE"
+    },
+    {
+      "invoice_no": "INV-RND-119",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "rounding_diff",
+      "diff_amount": 1.5,
+      "expected_pass": "MISMATCH_DIFF"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-200",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-201",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-202",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-203",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-204",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-205",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-206",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-207",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-208",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-209",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-210",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-211",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-212",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-213",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-214",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-215",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-216",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-217",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-218",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-219",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-220",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-221",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-222",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-223",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-2B-ONLY-224",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "missing_in_books",
+      "expected_pass": "MISSING_IN_BOOKS",
+      "expected_suggestion": "pending"
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-300",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 1080
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-301",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 1134
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-302",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 1188
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-303",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 1242
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-304",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 1296
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-305",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 1350
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-306",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 1404
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-307",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 1458
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-308",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 1512
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-309",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 1566
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-310",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 1620
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-311",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 1674
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-312",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 1728
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-313",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 1782
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-314",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 1836
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-315",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 1890
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-316",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 1944
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-317",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 1998
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-318",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 2052
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-319",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 2106
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-320",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 2160
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-321",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 2214
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-322",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 2268
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-323",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 2322
+    },
+    {
+      "invoice_no": "INV-BOOKS-ONLY-324",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "missing_in_2b",
+      "expected_pass": "MISSING_IN_2B",
+      "itc_at_risk": 2376
+    },
+    {
+      "invoice_no": "INV-2026-1001",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "duplicate_in_books",
+      "expected_pass": "PROBABLE_DUPLICATE",
+      "expected_suggestion": "reject"
+    },
+    {
+      "invoice_no": "INV-2026-1011",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "duplicate_in_books",
+      "expected_pass": "PROBABLE_DUPLICATE",
+      "expected_suggestion": "reject"
+    },
+    {
+      "invoice_no": "INV-2026-1021",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "duplicate_in_books",
+      "expected_pass": "PROBABLE_DUPLICATE",
+      "expected_suggestion": "reject"
+    },
+    {
+      "invoice_no": "INV-2026-1031",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "duplicate_in_books",
+      "expected_pass": "PROBABLE_DUPLICATE",
+      "expected_suggestion": "reject"
+    },
+    {
+      "invoice_no": "INV-2026-1041",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "duplicate_in_books",
+      "expected_pass": "PROBABLE_DUPLICATE",
+      "expected_suggestion": "reject"
+    },
+    {
+      "invoice_no": "INV-2026-1051",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "duplicate_in_books",
+      "expected_pass": "PROBABLE_DUPLICATE",
+      "expected_suggestion": "reject"
+    },
+    {
+      "invoice_no": "INV-2026-1061",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "duplicate_in_books",
+      "expected_pass": "PROBABLE_DUPLICATE",
+      "expected_suggestion": "reject"
+    },
+    {
+      "invoice_no": "INV-2026-1071",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "duplicate_in_books",
+      "expected_pass": "PROBABLE_DUPLICATE",
+      "expected_suggestion": "reject"
+    },
+    {
+      "invoice_no": "INV-2026-1081",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "duplicate_in_books",
+      "expected_pass": "PROBABLE_DUPLICATE",
+      "expected_suggestion": "reject"
+    },
+    {
+      "invoice_no": "INV-2026-1091",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "duplicate_in_books",
+      "expected_pass": "PROBABLE_DUPLICATE",
+      "expected_suggestion": "reject"
+    },
+    {
+      "invoice_no": "INV-2026-1101",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "duplicate_in_books",
+      "expected_pass": "PROBABLE_DUPLICATE",
+      "expected_suggestion": "reject"
+    },
+    {
+      "invoice_no": "INV-2026-1111",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "duplicate_in_books",
+      "expected_pass": "PROBABLE_DUPLICATE",
+      "expected_suggestion": "reject"
+    },
+    {
+      "invoice_no": "INV-2026-1121",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "duplicate_in_books",
+      "expected_pass": "PROBABLE_DUPLICATE",
+      "expected_suggestion": "reject"
+    },
+    {
+      "invoice_no": "INV-2026-1131",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "duplicate_in_books",
+      "expected_pass": "PROBABLE_DUPLICATE",
+      "expected_suggestion": "reject"
+    },
+    {
+      "invoice_no": "INV-2026-1141",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "duplicate_in_books",
+      "expected_pass": "PROBABLE_DUPLICATE",
+      "expected_suggestion": "reject"
+    },
+    {
+      "invoice_no": "CN-2026-501",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-502",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-503",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-504",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-505",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-506",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-507",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-508",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-509",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-510",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-511",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-512",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-513",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-514",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-515",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-516",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-517",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-518",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-519",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-520",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-521",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-522",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-523",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-524",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-525",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-526",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-527",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-528",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-529",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-530",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-531",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-532",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-533",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-534",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-535",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-536",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-537",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-538",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-539",
+      "supplier_gstin": "27BBMPK1234A1Z4",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-540",
+      "supplier_gstin": "27CCDPK5678B1ZK",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-541",
+      "supplier_gstin": "24DDEPK9012C1Z0",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-542",
+      "supplier_gstin": "29EEFPK3456D1ZG",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-543",
+      "supplier_gstin": "07FFGPK7890E1Z2",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-544",
+      "supplier_gstin": "33GGHPK2345F1ZL",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-545",
+      "supplier_gstin": "27HHIPK6789G1ZK",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-546",
+      "supplier_gstin": "27IIJPK1122H1ZC",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-547",
+      "supplier_gstin": "27JJKPK3344I1ZT",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-548",
+      "supplier_gstin": "27KKLPK5566J1ZB",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-549",
+      "supplier_gstin": "27AAPFU9391F1ZF",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    },
+    {
+      "invoice_no": "CN-2026-550",
+      "supplier_gstin": "27AAGCB2221C1ZC",
+      "defect_type": "credit_note",
+      "expected_pass": "P1_EXACT"
+    }
+  ]
+}

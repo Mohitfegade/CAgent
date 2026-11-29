@@ -1,0 +1,112 @@
+{
+  "id": "bill-15-thermal-slip",
+  "title": "Faded Thermal Slip with OCR Artifacts & Missing Tax Split",
+  "description": "Faded 58mm thermal POS cash slip with scanner noise and low OCR resolution. Missing explicit CGST/SGST tax breakdown and recipient GSTIN. Composite extraction confidence falls below the statutory threshold (0.92), routing to needs_review with low_confidence warning.",
+  "category": "pos_thermal_faded",
+  "raw_input": {
+    "document_type": "image/jpeg",
+    "ocr_text": "========================================\n       QUICK BITES CAFE & BAKERY        \n  Station Rd, Thane West, Thane 400601  \n         GSTIN: 27AAACQ3322Q1Z6         \n========================================\nRcpt No: POS-44109     Date: 22/10/2026\nTime: 14:15            Terminal: T-01\nCustomer: Counter Sale (Cash)\n----------------------------------------\nItem               Qty   Rate    Total\n----------------------------------------\nCold Brew Coffee     2  120.00  240.00\nVeg Grilled Wrap     1  160.00  160.00\n----------------------------------------\nSubtotal Taxable:               ₹400.00\nTotal GST (5%):                  ₹20.00\n----------------------------------------\nNET AMOUNT DUE:                 ₹420.00\n========================================\n       THANK YOU! VISIT AGAIN!          "
+  },
+  "raw_extracted": {
+    "supplier_name": { "value": "QUICK BITES CAFE & BAKERY", "confidence": 0.82 },
+    "supplier_gstin": { "value": "27AAACQ3322Q1Z6", "confidence": 0.84 },
+    "supplier_address": { "value": "Station Rd, Thane West, Thane 400601", "confidence": 0.78 },
+    "buyer_name": { "value": "Counter Sale (Cash)", "confidence": 0.70 },
+    "buyer_gstin": { "value": null, "confidence": 0.85 },
+    "invoice_no": { "value": "POS-44109", "confidence": 0.82 },
+    "invoice_date": { "value": "22/10/2026", "confidence": 0.80 },
+    "place_of_supply": { "value": "27", "confidence": 0.78 },
+    "is_tax_invoice": { "value": true, "confidence": 0.80 },
+    "is_bill_of_supply": { "value": false, "confidence": 0.85 },
+    "is_credit_note": { "value": false, "confidence": 0.85 },
+    "taxable_value": { "value": 400.00, "confidence": 0.81 },
+    "cgst": { "value": null, "confidence": 0.50 },
+    "sgst": { "value": null, "confidence": 0.50 },
+    "igst": { "value": 0.00, "confidence": 0.85 },
+    "cess": { "value": 0.00, "confidence": 0.85 },
+    "round_off": { "value": 0.00, "confidence": 0.85 },
+    "total": { "value": 420.00, "confidence": 0.82 },
+    "line_items": [
+      {
+        "item_description": { "value": "Cold Brew Coffee", "confidence": 0.78 },
+        "hsn_code": { "value": null, "confidence": 0.50 },
+        "quantity": { "value": 2, "confidence": 0.80 },
+        "unit_price": { "value": 120.00, "confidence": 0.80 },
+        "taxable_value": { "value": 240.00, "confidence": 0.80 },
+        "gst_rate": { "value": 5, "confidence": 0.78 },
+        "cgst_amount": { "value": null, "confidence": 0.40 },
+        "sgst_amount": { "value": null, "confidence": 0.40 },
+        "igst_amount": { "value": 0.00, "confidence": 0.85 },
+        "cess_amount": { "value": 0.00, "confidence": 0.85 },
+        "total_amount": { "value": 252.00, "confidence": 0.80 }
+      },
+      {
+        "item_description": { "value": "Veg Grilled Wrap", "confidence": 0.78 },
+        "hsn_code": { "value": null, "confidence": 0.50 },
+        "quantity": { "value": 1, "confidence": 0.80 },
+        "unit_price": { "value": 160.00, "confidence": 0.80 },
+        "taxable_value": { "value": 160.00, "confidence": 0.80 },
+        "gst_rate": { "value": 5, "confidence": 0.78 },
+        "cgst_amount": { "value": null, "confidence": 0.40 },
+        "sgst_amount": { "value": null, "confidence": 0.40 },
+        "igst_amount": { "value": 0.00, "confidence": 0.85 },
+        "cess_amount": { "value": 0.00, "confidence": 0.85 },
+        "total_amount": { "value": 168.00, "confidence": 0.80 }
+      }
+    ]
+  },
+  "ground_truth": {
+    "supplier_name": "QUICK BITES CAFE & BAKERY",
+    "supplier_gstin": "27AAACQ3322Q1Z6",
+    "supplier_address": "Station Rd, Thane West, Thane 400601",
+    "buyer_name": "Counter Sale (Cash)",
+    "buyer_gstin": null,
+    "invoice_no": "POS-44109",
+    "invoice_date": "2026-10-22",
+    "place_of_supply": "27",
+    "is_tax_invoice": true,
+    "is_bill_of_supply": false,
+    "is_credit_note": false,
+    "taxable_value": 400.00,
+    "cgst": null,
+    "sgst": null,
+    "igst": 0.00,
+    "cess": 0.00,
+    "round_off": 0.00,
+    "total": 420.00,
+    "line_items": [
+      {
+        "line_number": 1,
+        "item_description": "Cold Brew Coffee",
+        "hsn_code": null,
+        "quantity": 2,
+        "unit_price": 120.00,
+        "taxable_value": 240.00,
+        "gst_rate": 5,
+        "cgst_amount": null,
+        "sgst_amount": null,
+        "igst_amount": 0.00,
+        "cess_amount": 0.00,
+        "total_amount": 252.00
+      },
+      {
+        "line_number": 2,
+        "item_description": "Veg Grilled Wrap",
+        "hsn_code": null,
+        "quantity": 1,
+        "unit_price": 160.00,
+        "taxable_value": 160.00,
+        "gst_rate": 5,
+        "cgst_amount": null,
+        "sgst_amount": null,
+        "igst_amount": 0.00,
+        "cess_amount": 0.00,
+        "total_amount": 168.00
+      }
+    ],
+    "expected_flags": ["buyer_gstin_missing", "low_confidence"],
+    "expected_status": "needs_review",
+    "expected_confidence_min": 0.70,
+    "routing_reason": "Faded thermal slip with missing explicit CGST/SGST breakdown and low OCR confidence requires human review"
+  }
+}

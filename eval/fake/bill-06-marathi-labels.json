@@ -1,0 +1,85 @@
+{
+  "id": "bill-06-marathi-labels",
+  "title": "Bilingual Marathi Invoice with Devanagari Numerals",
+  "description": "Bilingual invoice containing Marathi statutory headers (कर बीजक, दिनांक, करपात्र रक्कम, एकूण रक्कम) and Devanagari numerals (०..९). Tests localization normalization into ASCII digits and ISO calendar dates.",
+  "category": "multilingual",
+  "raw_input": {
+    "document_type": "image/jpeg",
+    "ocr_text": "कर बीजक (TAX INVOICE)\nसह्याद्री कृषी उद्योग (Sahyadri Krishi Udyog)\nप्रोप्रायटर: मारुती जाधव\nमार्केट यार्ड, सातारा ४१५००१\nजीएसटीएन (GSTIN): २७AAMPJ३३२२J१ZO\n\nखरेदीदार (Billed To):\nMetro Retail Solutions LLP\nShop 12, Phoenix Marketcity, Kurla West, Mumbai 400070\nGSTIN: 27AACCG1122C1ZD\n\nबीजक क्रमांक (Invoice No): SKU-२६-०८९\nदिनांक (Date): १२/१०/२०२६\nपुरवठ्याचे ठिकाण (Place of Supply): २७-महाराष्ट्र\n\nतपशील (Description)                   HSN    नग (Qty)  दर (Rate)    करपात्र रक्कम    CGST(२.५%)  SGST(२.५%)  एकूण रक्कम\nसेंद्रिय गूळ (Organic Jaggery 10kg)   १७०१   १०       ५००.००       ५,०००.००         १२५.००      १२५.००      ५,२५०.००\n\nकरपात्र मूल्य (Taxable Subtotal): ₹५,०००.००\nकेंद्रीय वस्तू व सेवा कर CGST (2.5%): ₹१२५.००\nराज्य वस्तू व सेवा कर SGST (2.5%): ₹१२५.००\nएकूण देय रक्कम (Total Invoice Value): ₹५,२५०.००\nअक्षरी रक्कम: पाच हजार दोनशे पन्नास रुपये फक्त"
+  },
+  "raw_extracted": {
+    "supplier_name": { "value": "सह्याद्री कृषी उद्योग (Sahyadri Krishi Udyog)", "confidence": 0.96 },
+    "supplier_gstin": { "value": "27AAMPJ3322J1ZO", "confidence": 0.95 },
+    "supplier_address": { "value": "मार्केट यार्ड, सातारा ४१५००१", "confidence": 0.93 },
+    "buyer_name": { "value": "Metro Retail Solutions LLP", "confidence": 0.97 },
+    "buyer_gstin": { "value": "27AACCG1122C1ZD", "confidence": 0.98 },
+    "invoice_no": { "value": "SKU-26-089", "confidence": 0.96 },
+    "invoice_date": { "value": "12/10/2026", "confidence": 0.95 },
+    "place_of_supply": { "value": "27", "confidence": 0.95 },
+    "is_tax_invoice": { "value": true, "confidence": 0.99 },
+    "is_bill_of_supply": { "value": false, "confidence": 0.99 },
+    "is_credit_note": { "value": false, "confidence": 0.99 },
+    "taxable_value": { "value": 5000.00, "confidence": 0.98 },
+    "cgst": { "value": 125.00, "confidence": 0.98 },
+    "sgst": { "value": 125.00, "confidence": 0.98 },
+    "igst": { "value": 0.00, "confidence": 0.99 },
+    "cess": { "value": 0.00, "confidence": 0.99 },
+    "round_off": { "value": 0.00, "confidence": 0.99 },
+    "total": { "value": 5250.00, "confidence": 0.98 },
+    "line_items": [
+      {
+        "item_description": { "value": "सेंद्रिय गूळ (Organic Jaggery 10kg)", "confidence": 0.95 },
+        "hsn_code": { "value": "1701", "confidence": 0.94 },
+        "quantity": { "value": 10, "confidence": 0.96 },
+        "unit_price": { "value": 500.00, "confidence": 0.97 },
+        "taxable_value": { "value": 5000.00, "confidence": 0.98 },
+        "gst_rate": { "value": 5, "confidence": 0.98 },
+        "cgst_amount": { "value": 125.00, "confidence": 0.98 },
+        "sgst_amount": { "value": 125.00, "confidence": 0.98 },
+        "igst_amount": { "value": 0.00, "confidence": 0.99 },
+        "cess_amount": { "value": 0.00, "confidence": 0.99 },
+        "total_amount": { "value": 5250.00, "confidence": 0.98 }
+      }
+    ]
+  },
+  "ground_truth": {
+    "supplier_name": "सह्याद्री कृषी उद्योग (Sahyadri Krishi Udyog)",
+    "supplier_gstin": "27AAMPJ3322J1ZO",
+    "supplier_address": "मार्केट यार्ड, सातारा ४१५००१",
+    "buyer_name": "Metro Retail Solutions LLP",
+    "buyer_gstin": "27AACCG1122C1ZD",
+    "invoice_no": "SKU-26-089",
+    "invoice_date": "2026-10-12",
+    "place_of_supply": "27",
+    "is_tax_invoice": true,
+    "is_bill_of_supply": false,
+    "is_credit_note": false,
+    "taxable_value": 5000.00,
+    "cgst": 125.00,
+    "sgst": 125.00,
+    "igst": 0.00,
+    "cess": 0.00,
+    "round_off": 0.00,
+    "total": 5250.00,
+    "line_items": [
+      {
+        "line_number": 1,
+        "item_description": "सेंद्रिय गूळ (Organic Jaggery 10kg)",
+        "hsn_code": "1701",
+        "quantity": 10,
+        "unit_price": 500.00,
+        "taxable_value": 5000.00,
+        "gst_rate": 5,
+        "cgst_amount": 125.00,
+        "sgst_amount": 125.00,
+        "igst_amount": 0.00,
+        "cess_amount": 0.00,
+        "total_amount": 5250.00
+      }
+    ],
+    "expected_flags": ["sole_proprietor_data"],
+    "expected_status": "draft",
+    "expected_confidence_min": 0.93,
+    "routing_reason": "Devanagari numerals and Marathi labels correctly normalized; valid arithmetic routes to draft"
+  }
+}

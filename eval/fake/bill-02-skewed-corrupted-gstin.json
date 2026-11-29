@@ -1,0 +1,85 @@
+{
+  "id": "bill-02-skewed-corrupted-gstin",
+  "title": "Skewed Scan with Corrupted Character 'O' for '0' in GSTIN",
+  "description": "Invoice image scanned at an angle where the digit '0' at index 8 of supplier GSTIN is misread by OCR as letter 'O' ('27AAYPJO076P1ZD'). A robust GSTIN normalizer repairs look-alike characters in digit positions using Luhn checksum verification.",
+  "category": "ocr_corruption",
+  "raw_input": {
+    "document_type": "image/jpeg",
+    "ocr_text": "TAX INVOICE\nShree Ganesh Stationery & Prints\nProp: Jayant Patil\nShop No 4, Shivaji Chowk, Kolhapur 416002\nGSTIN: 27AAYPJ9O76P1ZD\n\nBuyer: Metro Retail Solutions LLP\nShop 12, Phoenix Marketcity, Kurla West, Mumbai 400070\nGSTIN: 27AACCG1122C1ZD\n\nInv No: SGS/26/104\nDate: 18-10-2026\nPlace of Supply: 27\n\nItem Description                   HSN   Qty  Rate      Amount    GST Rate  CGST    SGST    Total\nA4 Bond Paper Reams (Box of 10)    4802  5    1,200.00  6,000.00  12%       360.00  360.00  6,720.00\n\nTotal Taxable: ₹6,000.00\nCGST (6%): ₹360.00\nSGST (6%): ₹360.00\nTotal Invoice Amount: ₹6,720.00"
+  },
+  "raw_extracted": {
+    "supplier_name": { "value": "Shree Ganesh Stationery & Prints", "confidence": 0.94 },
+    "supplier_gstin": { "value": "27AAYPJ9O76P1ZD", "confidence": 0.88, "evidence_text": "GSTIN: 27AAYPJ9O76P1ZD" },
+    "supplier_address": { "value": "Shop No 4, Shivaji Chowk, Kolhapur 416002", "confidence": 0.92 },
+    "buyer_name": { "value": "Metro Retail Solutions LLP", "confidence": 0.96 },
+    "buyer_gstin": { "value": "27AACCG1122C1ZD", "confidence": 0.98 },
+    "invoice_no": { "value": "SGS/26/104", "confidence": 0.97 },
+    "invoice_date": { "value": "18-10-2026", "confidence": 0.96 },
+    "place_of_supply": { "value": "27", "confidence": 0.95 },
+    "is_tax_invoice": { "value": true, "confidence": 0.99 },
+    "is_bill_of_supply": { "value": false, "confidence": 0.99 },
+    "is_credit_note": { "value": false, "confidence": 0.99 },
+    "taxable_value": { "value": 6000.00, "confidence": 0.99 },
+    "cgst": { "value": 360.00, "confidence": 0.98 },
+    "sgst": { "value": 360.00, "confidence": 0.98 },
+    "igst": { "value": 0.00, "confidence": 0.99 },
+    "cess": { "value": 0.00, "confidence": 0.99 },
+    "round_off": { "value": 0.00, "confidence": 0.99 },
+    "total": { "value": 6720.00, "confidence": 0.99 },
+    "line_items": [
+      {
+        "item_description": { "value": "A4 Bond Paper Reams (Box of 10)", "confidence": 0.96 },
+        "hsn_code": { "value": "4802", "confidence": 0.95 },
+        "quantity": { "value": 5, "confidence": 0.98 },
+        "unit_price": { "value": 1200.00, "confidence": 0.97 },
+        "taxable_value": { "value": 6000.00, "confidence": 0.98 },
+        "gst_rate": { "value": 12, "confidence": 0.98 },
+        "cgst_amount": { "value": 360.00, "confidence": 0.98 },
+        "sgst_amount": { "value": 360.00, "confidence": 0.98 },
+        "igst_amount": { "value": 0.00, "confidence": 0.99 },
+        "cess_amount": { "value": 0.00, "confidence": 0.99 },
+        "total_amount": { "value": 6720.00, "confidence": 0.98 }
+      }
+    ]
+  },
+  "ground_truth": {
+    "supplier_name": "Shree Ganesh Stationery & Prints",
+    "supplier_gstin": "27AAYPJ9076P1ZD",
+    "supplier_address": "Shop No 4, Shivaji Chowk, Kolhapur 416002",
+    "buyer_name": "Metro Retail Solutions LLP",
+    "buyer_gstin": "27AACCG1122C1ZD",
+    "invoice_no": "SGS/26/104",
+    "invoice_date": "2026-10-18",
+    "place_of_supply": "27",
+    "is_tax_invoice": true,
+    "is_bill_of_supply": false,
+    "is_credit_note": false,
+    "taxable_value": 6000.00,
+    "cgst": 360.00,
+    "sgst": 360.00,
+    "igst": 0.00,
+    "cess": 0.00,
+    "round_off": 0.00,
+    "total": 6720.00,
+    "line_items": [
+      {
+        "line_number": 1,
+        "item_description": "A4 Bond Paper Reams (Box of 10)",
+        "hsn_code": "4802",
+        "quantity": 5,
+        "unit_price": 1200.00,
+        "taxable_value": 6000.00,
+        "gst_rate": 12,
+        "cgst_amount": 360.00,
+        "sgst_amount": 360.00,
+        "igst_amount": 0.00,
+        "cess_amount": 0.00,
+        "total_amount": 6720.00
+      }
+    ],
+    "expected_flags": ["sole_proprietor_data"],
+    "expected_status": "draft",
+    "expected_confidence_min": 0.92,
+    "routing_reason": "Repaired look-alike 'O'->'0' in GSTIN matches Luhn check; sole proprietor info flag does not block draft status"
+  }
+}

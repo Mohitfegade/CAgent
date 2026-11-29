@@ -1,0 +1,88 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  pull_request:
+    branches:
+      - main
+      - master
+
+jobs:
+  ci:
+    name: CI
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run lint
+        run: npm run lint
+
+      - name: Run typecheck
+        run: npm run typecheck
+
+      - name: Run unit and integration tests
+        run: npm test
+
+      - name: Run schema sync check
+        run: npm run check:schema
+
+      - name: Run design token check
+        run: npm run check-tokens
+
+      - name: Run build
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: https://placeholder-project.supabase.co
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.placeholderKey
+          NEXT_PUBLIC_SITE_URL: http://localhost:3000
+          NEXT_PUBLIC_DEMO_MODE: 'false'
+        run: npm run build
+
+      - name: Setup Supabase CLI
+        uses: supabase/setup-cli@v1
+        with:
+          version: latest
+
+      - name: Start local Supabase
+        run: supabase start
+
+      - name: Reset database and apply migrations/seeds
+        run: npm run db:reset
+
+      - name: Run pgTAP RLS database tests
+        run: npm run db:test
+
+      # Note: `npm run smoke` (`scripts/smoke-test.mjs`) requires a live local Supabase instance
+      # started via `supabase start` (it connects to the local Auth/PostgREST API at 127.0.0.1:54321
+      # and must be skipped when running statelessly without Docker/Supabase).
+      - name: Run auth & invite smoke test against local Supabase
+        run: |
+          if status_env="$(supabase status -o env 2>/dev/null)"; then
+            while IFS='=' read -r key val; do
+              val="${val%\"}"
+              val="${val#\"}"
+              case "$key" in
+                API_URL) export NEXT_PUBLIC_SUPABASE_URL="$val" ;;
+                ANON_KEY) export NEXT_PUBLIC_SUPABASE_ANON_KEY="$val" ;;
+                SERVICE_ROLE_KEY) export SUPABASE_SERVICE_ROLE_KEY="$val" ;;
+              esac
+            done <<< "$status_env"
+          fi
+          npm run smoke
+
+      - name: Stop local Supabase
+        if: always()
+        run: supabase stop --no-backup
